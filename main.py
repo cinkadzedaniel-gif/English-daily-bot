@@ -3,6 +3,9 @@ from dotenv import load_dotenv
 import os 
 import asyncio
 from handlers.start import start_router
+from handlers.registation import reg_router
+from Test_level.test import level_router
+
 
 load_dotenv()
 
@@ -12,6 +15,10 @@ dp = Dispatcher()
 
 
 dp.include_router(start_router)
+dp.include_router(reg_router)
+dp.include_router(level_router)
+
+
 
 async def main():
     print("БОТ ЗАПУСТИВСЯ!!")
@@ -20,3 +27,6 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+
+
+#python3 main.py

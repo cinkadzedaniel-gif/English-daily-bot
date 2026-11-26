@@ -1,0 +1,86 @@
+A1 — Beginner
+Запитання 1
+await callback.message.edit_text(    "<b>1. Choose the correct answer</b>\n\n"    "I ___ a student.",    parse_mode="HTML",    reply_markup=A1_1)
+
+
+
+Запитання 2
+await callback.message.edit_text(    "<b>2. Choose the correct answer</b>\n\n"    "___ you like coffee?",    parse_mode="HTML",    reply_markup=A1_2)
+
+
+
+Додаткове запитання 3
+await callback.message.edit_text(    "<b>3. Choose the correct answer</b>\n\n"    "There ___ two books on the table.",    parse_mode="HTML",    reply_markup=A1_3)
+
+
+
+A2 — Elementary
+Запитання 4
+await callback.message.edit_text(    "<b>4. Choose the correct answer</b>\n\n"    "Yesterday, I ___ to the cinema.",    parse_mode="HTML",    reply_markup=A2_1)
+
+
+
+Запитання 5
+await callback.message.edit_text(    "<b>5. Choose the correct answer</b>\n\n"    "My brother is ___ than me.",    parse_mode="HTML",    reply_markup=A2_2)
+
+
+
+Додаткове запитання 6
+await callback.message.edit_text(    "<b>6. Choose the correct answer</b>\n\n"    "We ___ TV when our parents came home.",    parse_mode="HTML",    reply_markup=A2_3)
+
+
+
+B1 — Intermediate
+Запитання 7
+await callback.message.edit_text(    "<b>7. Choose the correct answer</b>\n\n"    "If I ___ enough money, I will buy a new laptop.",    parse_mode="HTML",    reply_markup=B1_1)
+
+
+
+Запитання 8
+await callback.message.edit_text(    "<b>8. Choose the correct answer</b>\n\n"    "She has lived in London ___ 2020.",    parse_mode="HTML",    reply_markup=B1_2)
+
+
+
+Додаткове запитання 9
+await callback.message.edit_text(    "<b>9. Read the text and answer the question</b>\n\n"    "Tom wanted to become a doctor, but after volunteering "    "at a technology centre, he became interested in programming. "    "He decided to study computer science at university.\n\n"    "Why did Tom become interested in programming?",    parse_mode="HTML",    reply_markup=B1_3)
+
+
+
+B2 — Upper-Intermediate
+Запитання 10
+await callback.message.edit_text(    "<b>10. Choose the correct answer</b>\n\n"    "By the time we arrived, the film ___.",    parse_mode="HTML",    reply_markup=B2_1)
+
+
+
+Запитання 11
+await callback.message.edit_text(    "<b>11. Choose the correct answer</b>\n\n"    "Despite ___ tired, she continued working.",    parse_mode="HTML",    reply_markup=B2_2)
+
+
+
+Додаткове запитання 12
+await callback.message.edit_text(    "<b>12. Choose the correct answer</b>\n\n"    "If I had known about the meeting, I ___ there.",    parse_mode="HTML",    reply_markup=B2_3)
+
+
+
+C1 — Advanced
+Запитання 13
+await callback.message.edit_text(    "<b>13. Choose the correct answer</b>\n\n"    "Hardly ___ the house when it started raining.",    parse_mode="HTML",    reply_markup=C1_1)
+
+
+
+Запитання 14
+await callback.message.edit_text(    "<b>14. Choose the correct answer</b>\n\n"    "The proposal was rejected, not because it was impractical, "    "___ because it was too expensive.",    parse_mode="HTML",    reply_markup=C1_2)
+
+
+
+Додаткове запитання 15
+await callback.message.edit_text(
+    "<b>15. Read the text and answer the question</b>\n\n"
+    "Although the new policy was initially welcomed as a practical "
+    "solution, its long-term consequences proved more complicated "
+    "than expected. Critics argued that it addressed the symptoms "
+    "rather than the underlying causes of the problem.\n\n"
+    "What is the main criticism of the policy?",
+    parse_mode="HTML",
+    reply_markup=C1_3
+)
