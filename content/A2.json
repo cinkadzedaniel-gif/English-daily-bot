@@ -1,0 +1,1951 @@
+[
+  {
+    "prompt": "We ___ our new neighbours last weekend.",
+    "options": [
+      "met",
+      "meet",
+      "meeting"
+    ],
+    "answer": "met",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Last weekend вказує на Past Simple; meet має неправильну форму met.\nПриклад: We met our new neighbours last weekend.",
+    "id": "A2-greetings-011",
+    "topic": "greetings",
+    "level": "A2",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Я вже надіслав їй повідомлення.»",
+    "options": [
+      "I've already sent her a message.",
+      "I already send her a message.",
+      "I've already send her a message."
+    ],
+    "answer": "I've already sent her a message.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Present Perfect утворюємо have/has + третя форма: have sent.\nПриклад: I've already sent her a message.",
+    "id": "A2-greetings-012",
+    "topic": "greetings",
+    "level": "A2",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "Have you ever ___ to Scotland?",
+    "answer": "been",
+    "accepted": [
+      "been"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "У Present Perfect після have вживаємо третю форму be — been.\nПриклад: Have you ever been to Scotland?",
+    "id": "A2-greetings-013",
+    "topic": "greetings",
+    "level": "A2",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Вона ще не відповіла на моє повідомлення.»",
+    "options": [
+      "She",
+      "hasn't",
+      "replied",
+      "to",
+      "my",
+      "message",
+      "yet."
+    ],
+    "answer": "She hasn't replied to my message yet.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Present Perfect з yet часто вживаємо, коли очікуємо на результат до тепер.\nПриклад: She hasn't replied to my message yet.",
+    "id": "A2-greetings-014",
+    "topic": "greetings",
+    "level": "A2",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "How long ___ you lived here?",
+    "options": [
+      "have",
+      "did",
+      "are"
+    ],
+    "answer": "have",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "How long питає про тривалість, що триває донині: have you lived.\nПриклад: How long have you lived here?",
+    "id": "A2-greetings-015",
+    "topic": "greetings",
+    "level": "A2",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Ми щойно приїхали.»",
+    "options": [
+      "We've just arrived.",
+      "We just arrive.",
+      "We are just arrived."
+    ],
+    "answer": "We've just arrived.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Just ставимо між have і третьою формою дієслова.\nПриклад: We've just arrived.",
+    "id": "A2-greetings-016",
+    "topic": "greetings",
+    "level": "A2",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "I haven't ___ him since Monday.",
+    "answer": "seen",
+    "accepted": [
+      "seen"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Після haven't потрібна третя форма see — seen.\nПриклад: I haven't seen him since Monday.",
+    "id": "A2-greetings-017",
+    "topic": "greetings",
+    "level": "A2",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Він працює тут із 2022 року.»",
+    "options": [
+      "He",
+      "has",
+      "worked",
+      "here",
+      "since",
+      "2022."
+    ],
+    "answer": "He has worked here since 2022.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Since називає момент початку; з he в Present Perfect вживаємо has.\nПриклад: He has worked here since 2022.",
+    "id": "A2-greetings-018",
+    "topic": "greetings",
+    "level": "A2",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "I'm waiting for it. Have you finished your homework ___?",
+    "options": [
+      "yet",
+      "just",
+      "still"
+    ],
+    "answer": "yet",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Yet природно ставимо в кінці запитання, коли чекаємо на результат.\nПриклад: I'm waiting for it. Have you finished your homework yet?",
+    "id": "A2-greetings-019",
+    "topic": "greetings",
+    "level": "A2",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Вони ніколи не літали літаком.»",
+    "options": [
+      "They have never flown by plane.",
+      "They never have fly by plane.",
+      "They have ever flown by plane."
+    ],
+    "answer": "They have never flown by plane.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Never стоїть після have; fly має третю форму flown.\nПриклад: They have never flown by plane.",
+    "id": "A2-greetings-020",
+    "topic": "greetings",
+    "level": "A2",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "My aunt's son is my ___.",
+    "options": [
+      "cousin",
+      "nephew",
+      "uncle"
+    ],
+    "answer": "cousin",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Дитина тітки або дядька — cousin, двоюрідний брат чи сестра.\nПриклад: My aunt's son is my cousin.",
+    "id": "A2-family-011",
+    "topic": "family",
+    "level": "A2",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Ми часто навідуємо бабусю у вихідні.»",
+    "options": [
+      "We often visit our grandmother at weekends.",
+      "We often visits our grandmother at weekends.",
+      "We are often visit our grandmother at weekends."
+    ],
+    "answer": "We often visit our grandmother at weekends.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "З we в Present Simple вживаємо visit без -s.\nПриклад: We often visit our grandmother at weekends.",
+    "id": "A2-family-012",
+    "topic": "family",
+    "level": "A2",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "My parents have been married ___ 2005.",
+    "answer": "since",
+    "accepted": [
+      "since"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Since ставимо перед роком або конкретним моментом початку.\nПриклад: My parents have been married since 2005.",
+    "id": "A2-family-013",
+    "topic": "family",
+    "level": "A2",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Моя старша сестра навчається в університеті.»",
+    "options": [
+      "My",
+      "older",
+      "sister",
+      "studies",
+      "at",
+      "university."
+    ],
+    "answer": "My older sister studies at university.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Older порівнює вік; з my sister у Present Simple studies має закінчення -s.\nПриклад: My older sister studies at university.",
+    "id": "A2-family-014",
+    "topic": "family",
+    "level": "A2",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "Both of my brothers ___ very different.",
+    "options": [
+      "are",
+      "is",
+      "be"
+    ],
+    "answer": "are",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Both означає «обидва», тому підмет множини потребує are.\nПриклад: Both of my brothers are very different.",
+    "id": "A2-family-015",
+    "topic": "family",
+    "level": "A2",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Дядько переїхав до Канади минулого року.»",
+    "options": [
+      "My uncle moved to Canada last year.",
+      "My uncle has move to Canada last year.",
+      "My uncle move to Canada last year."
+    ],
+    "answer": "My uncle moved to Canada last year.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Last year вимагає Past Simple; правильне дієслово move має форму moved.\nПриклад: My uncle moved to Canada last year.",
+    "id": "A2-family-016",
+    "topic": "family",
+    "level": "A2",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "Anna is my cousin. Her mother is my ___.",
+    "answer": "aunt",
+    "accepted": [
+      "aunt"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Мама двоюрідної сестри для мене — тітка, aunt.\nПриклад: Anna is my cousin. Her mother is my aunt.",
+    "id": "A2-family-017",
+    "topic": "family",
+    "level": "A2",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Діти моєї сестри дуже веселі.»",
+    "options": [
+      "My",
+      "sister's",
+      "children",
+      "are",
+      "very",
+      "cheerful."
+    ],
+    "answer": "My sister's children are very cheerful.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "'s показує належність; children — неправильна множина від child.\nПриклад: My sister's children are very cheerful.",
+    "id": "A2-family-018",
+    "topic": "family",
+    "level": "A2",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "My grandfather is ___ person in our family.",
+    "options": [
+      "the oldest",
+      "older",
+      "old"
+    ],
+    "answer": "the oldest",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Найвищий ступінь old — the oldest; перед ним зазвичай ставимо the.\nПриклад: My grandfather is the oldest person in our family.",
+    "id": "A2-family-019",
+    "topic": "family",
+    "level": "A2",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «У нього дві молодші сестри.»",
+    "options": [
+      "He has two younger sisters.",
+      "He have two young sister.",
+      "He is two younger sisters."
+    ],
+    "answer": "He has two younger sisters.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "З he вживаємо has; після two іменник sisters має множину.\nПриклад: He has two younger sisters.",
+    "id": "A2-family-020",
+    "topic": "family",
+    "level": "A2",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "There isn't ___ cheese in the fridge.",
+    "options": [
+      "much",
+      "many",
+      "a few"
+    ],
+    "answer": "much",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Cheese незлічуваний, тому в запереченні вживаємо much.\nПриклад: There isn't much cheese in the fridge.",
+    "id": "A2-food-011",
+    "topic": "food",
+    "level": "A2",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Ми замовили курку з рисом.»",
+    "options": [
+      "We ordered chicken with rice.",
+      "We order chicken with rice yesterday.",
+      "We were order chicken and rice."
+    ],
+    "answer": "We ordered chicken with rice.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Ordered — Past Simple від order; chicken і rice тут назви їжі.\nПриклад: We ordered chicken with rice.",
+    "id": "A2-food-012",
+    "topic": "food",
+    "level": "A2",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "Could I have a ___ of water, please?",
+    "answer": "bottle",
+    "accepted": [
+      "bottle"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Для тари вживаємо a bottle of water — пляшка води.\nПриклад: Could I have a bottle of water, please?",
+    "id": "A2-food-013",
+    "topic": "food",
+    "level": "A2",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Якщо додаси лимон, чай буде смачнішим.»",
+    "options": [
+      "If",
+      "you",
+      "add",
+      "lemon,",
+      "the",
+      "tea",
+      "will",
+      "taste",
+      "better."
+    ],
+    "answer": "If you add lemon, the tea will taste better.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "У First Conditional після if вживаємо Present Simple, а в іншій частині — will.\nПриклад: If you add lemon, the tea will taste better.",
+    "id": "A2-food-014",
+    "topic": "food",
+    "level": "A2",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "This soup tastes ___. Could I have the recipe?",
+    "options": [
+      "delicious",
+      "deliciously",
+      "deliciousness"
+    ],
+    "answer": "delicious",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Після tastes як дієслова-зв'язки вживаємо прикметник delicious.\nПриклад: This soup tastes delicious. Could I have the recipe?",
+    "id": "A2-food-015",
+    "topic": "food",
+    "level": "A2",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Вона ще не пробувала індійську їжу.»",
+    "options": [
+      "She hasn't tried Indian food yet.",
+      "She didn't tried Indian food yet.",
+      "She hasn't try Indian food yet."
+    ],
+    "answer": "She hasn't tried Indian food yet.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Present Perfect: hasn't + третя форма tried; yet стоїть наприкінці.\nПриклад: She hasn't tried Indian food yet.",
+    "id": "A2-food-016",
+    "topic": "food",
+    "level": "A2",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "We need ___ eggs to make this cake.",
+    "answer": "a few",
+    "accepted": [
+      "a few"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Eggs можна порахувати; a few означає «кілька» зі злічуваною множиною.\nПриклад: We need a few eggs to make this cake.",
+    "id": "A2-food-017",
+    "topic": "food",
+    "level": "A2",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Я волію готувати вдома, а не їсти в кафе.»",
+    "options": [
+      "I",
+      "prefer",
+      "cooking",
+      "at",
+      "home",
+      "to",
+      "eating",
+      "out."
+    ],
+    "answer": "I prefer cooking at home to eating out.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Після prefer можна вжити -ing; конструкція prefer A to B порівнює вподобання.\nПриклад: I prefer cooking at home to eating out.",
+    "id": "A2-food-018",
+    "topic": "food",
+    "level": "A2",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "How ___ flour do we need?",
+    "options": [
+      "much",
+      "many",
+      "few"
+    ],
+    "answer": "much",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Flour незлічуваний, тому питаємо how much flour.\nПриклад: How much flour do we need?",
+    "id": "A2-food-019",
+    "topic": "food",
+    "level": "A2",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Офіціант приніс рахунок після десерту.»",
+    "options": [
+      "The waiter brought the bill after dessert.",
+      "The waiter bringed the bill after dessert.",
+      "The waiter has bring the bill after dessert."
+    ],
+    "answer": "The waiter brought the bill after dessert.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Bring — неправильне дієслово; його форма Past Simple — brought.\nПриклад: The waiter brought the bill after dessert.",
+    "id": "A2-food-020",
+    "topic": "food",
+    "level": "A2",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "The kitchen is ___ than the living room.",
+    "options": [
+      "brighter",
+      "brightest",
+      "more bright"
+    ],
+    "answer": "brighter",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Для короткого прикметника bright порівняльна форма — brighter than.\nПриклад: The kitchen is brighter than the living room.",
+    "id": "A2-home-011",
+    "topic": "home",
+    "level": "A2",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Ми вже пофарбували стіни.»",
+    "options": [
+      "We've already painted the walls.",
+      "We already paint the walls.",
+      "We have already paint the walls."
+    ],
+    "answer": "We've already painted the walls.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Present Perfect має форму have + painted; already ставимо після have.\nПриклад: We've already painted the walls.",
+    "id": "A2-home-012",
+    "topic": "home",
+    "level": "A2",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "There are ___ cupboards in this kitchen.",
+    "answer": "several",
+    "accepted": [
+      "several"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Several означає «кілька» і вживається зі злічуваними іменниками у множині.\nПриклад: There are several cupboards in this kitchen.",
+    "id": "A2-home-013",
+    "topic": "home",
+    "level": "A2",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Книжкова шафа стоїть навпроти вікна.»",
+    "options": [
+      "The",
+      "bookcase",
+      "is",
+      "opposite",
+      "the",
+      "window."
+    ],
+    "answer": "The bookcase is opposite the window.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Opposite означає «навпроти»; у місцевому описі вживаємо is.\nПриклад: The bookcase is opposite the window.",
+    "id": "A2-home-014",
+    "topic": "home",
+    "level": "A2",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "As advice, you ___ leave your shoes by the door.",
+    "options": [
+      "should",
+      "mustn't",
+      "couldn't"
+    ],
+    "answer": "should",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Should дає пораду; mustn't означає заборону.\nПриклад: As advice, you should leave your shoes by the door.",
+    "id": "A2-home-015",
+    "topic": "home",
+    "level": "A2",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Коли я прийшов, вони прибирали вітальню.»",
+    "options": [
+      "They were cleaning the living room when I arrived.",
+      "They cleaned the living room when I was arrive.",
+      "They are cleaning the living room when I arrived."
+    ],
+    "answer": "They were cleaning the living room when I arrived.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Тривала дія в минулому — were cleaning; коротка подія — arrived.\nПриклад: They were cleaning the living room when I arrived.",
+    "id": "A2-home-016",
+    "topic": "home",
+    "level": "A2",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "This room isn't large ___.",
+    "answer": "enough",
+    "accepted": [
+      "enough"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Enough після прикметника означає «достатньо»: large enough.\nПриклад: This room isn't large enough.",
+    "id": "A2-home-017",
+    "topic": "home",
+    "level": "A2",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «У ванній кімнаті немає вікна.»",
+    "options": [
+      "There",
+      "isn't",
+      "a",
+      "window",
+      "in",
+      "the",
+      "bathroom."
+    ],
+    "answer": "There isn't a window in the bathroom.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Для відсутності однієї речі кажемо There isn't a…\nПриклад: There isn't a window in the bathroom.",
+    "id": "A2-home-018",
+    "topic": "home",
+    "level": "A2",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "We ___ in this flat for three years.",
+    "options": [
+      "have lived",
+      "lived",
+      "are living"
+    ],
+    "answer": "have lived",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "For three years з дією, що триває донині, вказує на Present Perfect.\nПриклад: We have lived in this flat for three years.",
+    "id": "A2-home-019",
+    "topic": "home",
+    "level": "A2",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Диван занадто великий для цієї кімнати.»",
+    "options": [
+      "The sofa is too large for this room.",
+      "The sofa is enough large for this room.",
+      "The sofa too large this room."
+    ],
+    "answer": "The sofa is too large for this room.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Too + прикметник означає «занадто»; після large потрібне is.\nПриклад: The sofa is too large for this room.",
+    "id": "A2-home-020",
+    "topic": "home",
+    "level": "A2",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "At the moment, Maya ___ for her exam.",
+    "options": [
+      "is studying",
+      "studies",
+      "study"
+    ],
+    "answer": "is studying",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "At the moment вказує на дію зараз: Present Continuous, is + studying.\nПриклад: At the moment, Maya is studying for her exam.",
+    "id": "A2-routine-011",
+    "topic": "routine",
+    "level": "A2",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Я зазвичай їжджу на роботу потягом.»",
+    "options": [
+      "I usually travel to work by train.",
+      "I am usually travel to work by train.",
+      "I usual travel to work by train."
+    ],
+    "answer": "I usually travel to work by train.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Звичку описує Present Simple; usually ставимо перед основним дієсловом.\nПриклад: I usually travel to work by train.",
+    "id": "A2-routine-012",
+    "topic": "routine",
+    "level": "A2",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "While I was cooking, the phone ___.",
+    "answer": "rang",
+    "accepted": [
+      "rang"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Тривалу дію вводить while + Past Continuous; коротку подію передає Past Simple rang.\nПриклад: While I was cooking, the phone rang.",
+    "id": "A2-routine-013",
+    "topic": "routine",
+    "level": "A2",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Він ще не закінчив ранкове тренування.»",
+    "options": [
+      "He",
+      "hasn't",
+      "finished",
+      "his",
+      "morning",
+      "workout",
+      "yet."
+    ],
+    "answer": "He hasn't finished his morning workout yet.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Present Perfect із yet показує, що дія досі не завершена.\nПриклад: He hasn't finished his morning workout yet.",
+    "id": "A2-routine-014",
+    "topic": "routine",
+    "level": "A2",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "Yesterday, I ___ my missing keys in the kitchen.",
+    "options": [
+      "found",
+      "was finding",
+      "find"
+    ],
+    "answer": "found",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Found — завершена дія в Past Simple; дієслово find неправильне.\nПриклад: Yesterday, I found my missing keys in the kitchen.",
+    "id": "A2-routine-015",
+    "topic": "routine",
+    "level": "A2",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Ми ніколи не працюємо в неділю.»",
+    "options": [
+      "We never work on Sundays.",
+      "We don't never work on Sunday.",
+      "We are never work on Sundays."
+    ],
+    "answer": "We never work on Sundays.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Never уже дає заперечне значення, тому don't не додаємо.\nПриклад: We never work on Sundays.",
+    "id": "A2-routine-016",
+    "topic": "routine",
+    "level": "A2",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "She has been awake ___ 6 a.m.",
+    "answer": "since",
+    "accepted": [
+      "since"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Since вводить конкретний час початку; for вводить тривалість.\nПриклад: She has been awake since 6 a.m.",
+    "id": "A2-routine-017",
+    "topic": "routine",
+    "level": "A2",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «О сьомій вони ще їхали додому.»",
+    "options": [
+      "At",
+      "seven,",
+      "they",
+      "were",
+      "still",
+      "driving",
+      "home."
+    ],
+    "answer": "At seven, they were still driving home.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Past Continuous описує дію, яка тривала в конкретний момент минулого.\nПриклад: At seven, they were still driving home.",
+    "id": "A2-routine-018",
+    "topic": "routine",
+    "level": "A2",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "You ___ check your calendar before the meeting.",
+    "options": [
+      "should",
+      "should to",
+      "shoulds"
+    ],
+    "answer": "should",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Після модального should вживаємо дієслово без to і без закінчення.\nПриклад: You should check your calendar before the meeting.",
+    "id": "A2-routine-019",
+    "topic": "routine",
+    "level": "A2",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Вона готує вечерю щоп'ятниці.»",
+    "options": [
+      "She cooks dinner every Friday.",
+      "She cook dinner every Friday.",
+      "She is cook dinner every Friday."
+    ],
+    "answer": "She cooks dinner every Friday.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "З she у звичній дії Present Simple дієслово має закінчення -s.\nПриклад: She cooks dinner every Friday.",
+    "id": "A2-routine-020",
+    "topic": "routine",
+    "level": "A2",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "We have ___ homework tonight than yesterday.",
+    "options": [
+      "less",
+      "fewer",
+      "little"
+    ],
+    "answer": "less",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Homework незлічуване, тому порівнюємо кількість словом less.\nПриклад: We have less homework tonight than yesterday.",
+    "id": "A2-school-011",
+    "topic": "school",
+    "level": "A2",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Учитель попросив нас повторити нові слова.»",
+    "options": [
+      "The teacher asked us to revise the new words.",
+      "The teacher asked that we revised the new words.",
+      "The teacher asks us revise the new words yesterday."
+    ],
+    "answer": "The teacher asked us to revise the new words.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Ask someone to do something: asked us to revise; yesterday вимагає минулого часу.\nПриклад: The teacher asked us to revise the new words.",
+    "id": "A2-school-012",
+    "topic": "school",
+    "level": "A2",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "You ___ wear a helmet in the science lab.",
+    "answer": "must",
+    "accepted": [
+      "must"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Must виражає сильне правило або обов'язок.\nПриклад: You must wear a helmet in the science lab.",
+    "id": "A2-school-013",
+    "topic": "school",
+    "level": "A2",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Якщо я добре підготуюся, я складу іспит.»",
+    "options": [
+      "If",
+      "I",
+      "prepare",
+      "well,",
+      "I",
+      "will",
+      "pass",
+      "the",
+      "exam."
+    ],
+    "answer": "If I prepare well, I will pass the exam.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "First Conditional: Present Simple після if та will + дієслово в результаті.\nПриклад: If I prepare well, I will pass the exam.",
+    "id": "A2-school-014",
+    "topic": "school",
+    "level": "A2",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "This exercise is ___ than the last one.",
+    "options": [
+      "easier",
+      "more easy",
+      "easiest"
+    ],
+    "answer": "easier",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Easy змінює y на i перед -er: easier.\nПриклад: This exercise is easier than the last one.",
+    "id": "A2-school-015",
+    "topic": "school",
+    "level": "A2",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Вона навчається в цій школі вже два роки.»",
+    "options": [
+      "She has studied at this school for two years.",
+      "She studied at this school since two years.",
+      "She is study at this school for two years."
+    ],
+    "answer": "She has studied at this school for two years.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "For two years із періодом донині вимагає Present Perfect.\nПриклад: She has studied at this school for two years.",
+    "id": "A2-school-016",
+    "topic": "school",
+    "level": "A2",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "You mustn't ___ during the test.",
+    "answer": "talk",
+    "accepted": [
+      "talk"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Після mustn't вживаємо початкову форму talk без to.\nПриклад: You mustn't talk during the test.",
+    "id": "A2-school-017",
+    "topic": "school",
+    "level": "A2",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Ми ще не отримали результати тесту.»",
+    "options": [
+      "We",
+      "haven't",
+      "received",
+      "the",
+      "test",
+      "results",
+      "yet."
+    ],
+    "answer": "We haven't received the test results yet.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Present Perfect із yet описує очікуваний результат, якого поки немає.\nПриклад: We haven't received the test results yet.",
+    "id": "A2-school-018",
+    "topic": "school",
+    "level": "A2",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "Could you ___ me with this question?",
+    "options": [
+      "help",
+      "to help",
+      "helping"
+    ],
+    "answer": "help",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Після could вживаємо початкову форму дієслова без to.\nПриклад: Could you help me with this question?",
+    "id": "A2-school-019",
+    "topic": "school",
+    "level": "A2",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Мені дозволили користуватися словником.»",
+    "options": [
+      "I was allowed to use a dictionary.",
+      "I allowed to use a dictionary.",
+      "I was allowed use a dictionary."
+    ],
+    "answer": "I was allowed to use a dictionary.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Пасивна конструкція дозволу: was allowed to + дієслово.\nПриклад: I was allowed to use a dictionary.",
+    "id": "A2-school-020",
+    "topic": "school",
+    "level": "A2",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "The flight ___ at 8:30 yesterday morning.",
+    "options": [
+      "was delayed",
+      "is delayed",
+      "has delay"
+    ],
+    "answer": "was delayed",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Yesterday morning вимагає минулого часу; was delayed — пасивна форма.\nПриклад: The flight was delayed at 8:30 yesterday morning.",
+    "id": "A2-travel-011",
+    "topic": "travel",
+    "level": "A2",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Ми забронювали номер із видом на море.»",
+    "options": [
+      "We booked a room with a sea view.",
+      "We book a room with sea view yesterday.",
+      "We have book a room with a sea view."
+    ],
+    "answer": "We booked a room with a sea view.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Booked — Past Simple від book; with a sea view описує номер.\nПриклад: We booked a room with a sea view.",
+    "id": "A2-travel-012",
+    "topic": "travel",
+    "level": "A2",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "If you miss this bus, you ___ have to wait an hour.",
+    "answer": "will",
+    "accepted": [
+      "will"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "У First Conditional наслідок після if-частини часто має will.\nПриклад: If you miss this bus, you will have to wait an hour.",
+    "id": "A2-travel-013",
+    "topic": "travel",
+    "level": "A2",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Коли ми прибули, екскурсія вже почалася.»",
+    "options": [
+      "When",
+      "we",
+      "arrived,",
+      "the",
+      "tour",
+      "had",
+      "already",
+      "started."
+    ],
+    "answer": "When we arrived, the tour had already started.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Past Perfect had started показує дію, що сталася раніше за arrived.\nПриклад: When we arrived, the tour had already started.",
+    "id": "A2-travel-014",
+    "topic": "travel",
+    "level": "A2",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "You ___ buy a ticket before boarding the train.",
+    "options": [
+      "have to",
+      "has to",
+      "must to"
+    ],
+    "answer": "have to",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "З you вживаємо have to; конструкція означає необхідність.\nПриклад: You have to buy a ticket before boarding the train.",
+    "id": "A2-travel-015",
+    "topic": "travel",
+    "level": "A2",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Вони загубили багаж під час пересадки.»",
+    "options": [
+      "They lost their luggage during the transfer.",
+      "They have lose their luggage during the transfer.",
+      "They losed their luggage during the transfer."
+    ],
+    "answer": "They lost their luggage during the transfer.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Lose — неправильне дієслово; його Past Simple — lost.\nПриклад: They lost their luggage during the transfer.",
+    "id": "A2-travel-016",
+    "topic": "travel",
+    "level": "A2",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "The hotel is within walking ___.",
+    "answer": "distance",
+    "accepted": [
+      "distance"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Within walking distance означає «у пішій доступності».\nПриклад: The hotel is within walking distance.",
+    "id": "A2-travel-017",
+    "topic": "travel",
+    "level": "A2",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Якщо потяг затримається, ми зателефонуємо в готель.»",
+    "options": [
+      "If",
+      "the",
+      "train",
+      "is",
+      "delayed,",
+      "we'll",
+      "call",
+      "the",
+      "hotel."
+    ],
+    "answer": "If the train is delayed, we'll call the hotel.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Після if у First Conditional вживаємо теперішній час, не will.\nПриклад: If the train is delayed, we'll call the hotel.",
+    "id": "A2-travel-018",
+    "topic": "travel",
+    "level": "A2",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "The guide told us ___ our passports safely.",
+    "options": [
+      "to keep",
+      "keep",
+      "keeping"
+    ],
+    "answer": "to keep",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Tell someone to do something: told us to keep.\nПриклад: The guide told us to keep our passports safely.",
+    "id": "A2-travel-019",
+    "topic": "travel",
+    "level": "A2",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Я б хотів місце біля вікна.»",
+    "options": [
+      "I'd like a window seat.",
+      "I like a window seat yesterday.",
+      "I'd like window sit."
+    ],
+    "answer": "I'd like a window seat.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "I'd like — ввічливе скорочення I would like; seat означає місце для сидіння.\nПриклад: I'd like a window seat.",
+    "id": "A2-travel-020",
+    "topic": "travel",
+    "level": "A2",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "It ___ heavily when we left the house.",
+    "options": [
+      "was raining",
+      "rained",
+      "has rained"
+    ],
+    "answer": "was raining",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Дощ тривав у момент іншої минулої події: was raining, коли ми вийшли.\nПриклад: It was raining heavily when we left the house.",
+    "id": "A2-weather-011",
+    "topic": "weather",
+    "level": "A2",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «За прогнозом, завтра буде сонячно.»",
+    "options": [
+      "The forecast says it will be sunny tomorrow.",
+      "The forecast says it is sunny yesterday.",
+      "The forecast says it will sunny tomorrow."
+    ],
+    "answer": "The forecast says it will be sunny tomorrow.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Для прогнозу майбутнього вживаємо will be + прикметник.\nПриклад: The forecast says it will be sunny tomorrow.",
+    "id": "A2-weather-012",
+    "topic": "weather",
+    "level": "A2",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "The match was cancelled ___ to the storm.",
+    "answer": "due",
+    "accepted": [
+      "due"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Due to означає «через» і вводить причину.\nПриклад: The match was cancelled due to the storm.",
+    "id": "A2-weather-013",
+    "topic": "weather",
+    "level": "A2",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Поки ми йшли додому, почався сильний дощ.»",
+    "options": [
+      "While",
+      "we",
+      "were",
+      "walking",
+      "home,",
+      "it",
+      "started",
+      "to",
+      "rain",
+      "heavily."
+    ],
+    "answer": "While we were walking home, it started to rain heavily.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Тривалу дію після while ставимо в Past Continuous; подію — у Past Simple.\nПриклад: While we were walking home, it started to rain heavily.",
+    "id": "A2-weather-014",
+    "topic": "weather",
+    "level": "A2",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "The temperature has ___ below zero overnight.",
+    "options": [
+      "dropped",
+      "drop",
+      "dropping"
+    ],
+    "answer": "dropped",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Present Perfect має have/has + третю форму; drop → dropped.\nПриклад: The temperature has dropped below zero overnight.",
+    "id": "A2-weather-015",
+    "topic": "weather",
+    "level": "A2",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Попри холод, діти продовжували гратися.»",
+    "options": [
+      "Despite the cold, the children continued playing.",
+      "Despite it was cold, the children continued playing.",
+      "Although the cold, the children continued playing."
+    ],
+    "answer": "Despite the cold, the children continued playing.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Після despite вживаємо іменник або -ing; although потребує повного речення.\nПриклад: Despite the cold, the children continued playing.",
+    "id": "A2-weather-016",
+    "topic": "weather",
+    "level": "A2",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "There may be ___ showers in the afternoon.",
+    "answer": "heavy",
+    "accepted": [
+      "heavy"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Heavy — прикметник, що описує showers; перед іменником ставимо прикметник.\nПриклад: There may be heavy showers in the afternoon.",
+    "id": "A2-weather-017",
+    "topic": "weather",
+    "level": "A2",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Якщо вітер посилиться, політ можуть скасувати.»",
+    "options": [
+      "If",
+      "the",
+      "wind",
+      "gets",
+      "stronger,",
+      "the",
+      "flight",
+      "may",
+      "be",
+      "cancelled."
+    ],
+    "answer": "If the wind gets stronger, the flight may be cancelled.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Після if у First Conditional стоїть Present Simple; may виражає можливість.\nПриклад: If the wind gets stronger, the flight may be cancelled.",
+    "id": "A2-weather-018",
+    "topic": "weather",
+    "level": "A2",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "The roads are wet because it ___ all night.",
+    "options": [
+      "has been raining",
+      "rained",
+      "is rain"
+    ],
+    "answer": "has been raining",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Present Perfect Continuous описує тривалу дію з видимим результатом зараз.\nПриклад: The roads are wet because it has been raining all night.",
+    "id": "A2-weather-019",
+    "topic": "weather",
+    "level": "A2",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Метеорологи попередили нас про густий туман.»",
+    "options": [
+      "The forecasters warned us about thick fog.",
+      "The forecasters warned us for thick fog.",
+      "The forecasters warn us about thick fog yesterday."
+    ],
+    "answer": "The forecasters warned us about thick fog.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Warn someone about something: після warned вживаємо about.\nПриклад: The forecasters warned us about thick fog.",
+    "id": "A2-weather-020",
+    "topic": "weather",
+    "level": "A2",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "This jacket is ___ than the one I tried on.",
+    "options": [
+      "more expensive",
+      "expensiver",
+      "most expensive"
+    ],
+    "answer": "more expensive",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Для довгого прикметника expensive порівняльна форма утворюється з more.\nПриклад: This jacket is more expensive than the one I tried on.",
+    "id": "A2-shopping-011",
+    "topic": "shopping",
+    "level": "A2",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Чи можу я повернути цю сорочку?»",
+    "options": [
+      "Could I return this shirt?",
+      "Could I to return this shirt?",
+      "Can I returned this shirt?"
+    ],
+    "answer": "Could I return this shirt?",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Після could вживаємо початкову форму дієслова без to.\nПриклад: Could I return this shirt?",
+    "id": "A2-shopping-012",
+    "topic": "shopping",
+    "level": "A2",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "These trousers are too ___ for me.",
+    "answer": "tight",
+    "accepted": [
+      "tight"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Too + прикметник означає, що річ має надмірну властивість.\nПриклад: These trousers are too tight for me.",
+    "id": "A2-shopping-013",
+    "topic": "shopping",
+    "level": "A2",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Я купив це зі знижкою.»",
+    "options": [
+      "I",
+      "bought",
+      "this",
+      "at",
+      "a",
+      "discount."
+    ],
+    "answer": "I bought this at a discount.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Bought — неправильна форма Past Simple від buy; at a discount означає «зі знижкою».\nПриклад: I bought this at a discount.",
+    "id": "A2-shopping-014",
+    "topic": "shopping",
+    "level": "A2",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "Do you have this shirt in a larger ___?",
+    "options": [
+      "size",
+      "colour",
+      "brand"
+    ],
+    "answer": "size",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Larger size — більший розмір; colour називає колір.\nПриклад: Do you have this shirt in a larger size?",
+    "id": "A2-shopping-015",
+    "topic": "shopping",
+    "level": "A2",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Чек потрібен, щоб обміняти товар.»",
+    "options": [
+      "You need the receipt to exchange an item.",
+      "You need receipt for exchange item.",
+      "You need the recipe to exchange an item."
+    ],
+    "answer": "You need the receipt to exchange an item.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Receipt — чек; recipe — рецепт страви. To exchange означає «обміняти».\nПриклад: You need the receipt to exchange an item.",
+    "id": "A2-shopping-016",
+    "topic": "shopping",
+    "level": "A2",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "The shop was ___, so we bought nothing.",
+    "answer": "closed",
+    "accepted": [
+      "closed"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Was + closed описує стан крамниці в минулому.\nПриклад: The shop was closed, so we bought nothing.",
+    "id": "A2-shopping-017",
+    "topic": "shopping",
+    "level": "A2",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Ця ціна включає доставку.»",
+    "options": [
+      "This",
+      "price",
+      "includes",
+      "delivery."
+    ],
+    "answer": "This price includes delivery.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "З this price в однині в Present Simple вживаємо includes.\nПриклад: This price includes delivery.",
+    "id": "A2-shopping-018",
+    "topic": "shopping",
+    "level": "A2",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "The blue one isn't ___ enough for the black-tie event.",
+    "options": [
+      "formal",
+      "large",
+      "cheap"
+    ],
+    "answer": "formal",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Adjective + enough: достатньо формальний; enough стоїть після прикметника.\nПриклад: The blue one isn't formal enough for the black-tie event.",
+    "id": "A2-shopping-019",
+    "topic": "shopping",
+    "level": "A2",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Я шукаю подарунок для своєї сестри.»",
+    "options": [
+      "I'm looking for a present for my sister.",
+      "I'm looking a present to my sister.",
+      "I look for present my sister."
+    ],
+    "answer": "I'm looking for a present for my sister.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Look for — шукати; for my sister означає, для кого призначений подарунок.\nПриклад: I'm looking for a present for my sister.",
+    "id": "A2-shopping-020",
+    "topic": "shopping",
+    "level": "A2",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "He suggested ___ a board game after dinner.",
+    "options": [
+      "playing",
+      "to play",
+      "play"
+    ],
+    "answer": "playing",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Після suggest зазвичай ставимо дієслово з -ing: suggested playing.\nПриклад: He suggested playing a board game after dinner.",
+    "id": "A2-free_time-011",
+    "topic": "free_time",
+    "level": "A2",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Я звик прокидатися рано у вихідні.»",
+    "options": [
+      "I'm used to waking up early at weekends.",
+      "I use to wake up early at weekends.",
+      "I'm used wake up early at weekends."
+    ],
+    "answer": "I'm used to waking up early at weekends.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Be used to + -ing означає «звикнути до чогось».\nПриклад: I'm used to waking up early at weekends.",
+    "id": "A2-free_time-012",
+    "topic": "free_time",
+    "level": "A2",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "We ___ a live concert last Friday.",
+    "answer": "attended",
+    "accepted": [
+      "attended"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Last Friday вимагає Past Simple; attended означає «відвідали подію».\nПриклад: We attended a live concert last Friday.",
+    "id": "A2-free_time-013",
+    "topic": "free_time",
+    "level": "A2",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Вона хотіла б навчитися грати на гітарі.»",
+    "options": [
+      "She",
+      "would",
+      "like",
+      "to",
+      "learn",
+      "to",
+      "play",
+      "the",
+      "guitar."
+    ],
+    "answer": "She would like to learn to play the guitar.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Would like + to-infinitive ввічливо виражає бажання.\nПриклад: She would like to learn to play the guitar.",
+    "id": "A2-free_time-014",
+    "topic": "free_time",
+    "level": "A2",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "I enjoy ___ photos when I travel.",
+    "options": [
+      "taking",
+      "to take",
+      "take"
+    ],
+    "answer": "taking",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Після enjoy вживаємо дієслово з -ing: enjoy taking photos.\nПриклад: I enjoy taking photos when I travel.",
+    "id": "A2-free_time-015",
+    "topic": "free_time",
+    "level": "A2",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Ми дивилися фільм, коли вимкнулося світло.»",
+    "options": [
+      "We were watching a film when the lights went out.",
+      "We watched a film when the lights were going out.",
+      "We are watching a film when the lights went out."
+    ],
+    "answer": "We were watching a film when the lights went out.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Дія тривала — were watching; коротка подія — Past Simple went out.\nПриклад: We were watching a film when the lights went out.",
+    "id": "A2-free_time-016",
+    "topic": "free_time",
+    "level": "A2",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  },
+  {
+    "prompt": "She has taken ___ yoga recently.",
+    "answer": "up",
+    "accepted": [
+      "up"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Take up a hobby означає «почати займатися хобі».\nПриклад: She has taken up yoga recently.",
+    "id": "A2-free_time-017",
+    "topic": "free_time",
+    "level": "A2",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "fill_blank"
+  },
+  {
+    "prompt": "Склади англійське речення: «Якщо погода буде гарною, ми покатаємося на велосипедах.»",
+    "options": [
+      "If",
+      "the",
+      "weather",
+      "is",
+      "nice,",
+      "we'll",
+      "go",
+      "cycling."
+    ],
+    "answer": "If the weather is nice, we'll go cycling.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Після if ставимо Present Simple; у результаті — will + go.\nПриклад: If the weather is nice, we'll go cycling.",
+    "id": "A2-free_time-018",
+    "topic": "free_time",
+    "level": "A2",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "build_sentence"
+  },
+  {
+    "prompt": "They aren't keen ___ watching horror films.",
+    "options": [
+      "on",
+      "at",
+      "for"
+    ],
+    "answer": "on",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Казке кажемо keen on something або keen on doing something.\nПриклад: They aren't keen on watching horror films.",
+    "id": "A2-free_time-019",
+    "topic": "free_time",
+    "level": "A2",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "multiple_choice"
+  },
+  {
+    "prompt": "Translate into English: «Попри втому, він завершив марафон.»",
+    "options": [
+      "Although he was tired, he finished the marathon.",
+      "Despite he was tired, he finished the marathon.",
+      "Although being tired, he finished the marathon."
+    ],
+    "answer": "Although he was tired, he finished the marathon.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Although вводить підмет і присудок; despite передує іменнику або -ing.\nПриклад: Although he was tired, he finished the marathon.",
+    "id": "A2-free_time-020",
+    "topic": "free_time",
+    "level": "A2",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "translate_choice"
+  }
+]

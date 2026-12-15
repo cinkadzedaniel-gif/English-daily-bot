@@ -1,0 +1,1908 @@
+[
+  {
+    "id": "A1-greetings-01-mc",
+    "type": "multiple_choice",
+    "topic": "greetings",
+    "level": "A1",
+    "prompt": "I ___ Anna.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "am",
+      "is",
+      "are"
+    ],
+    "answer": "am",
+    "explanation_uk": "З I вживаємо am. З he / she / it — is; з you / we / they — are.\nПриклад: I am Anna.",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-greetings-01-tr",
+    "type": "translate_choice",
+    "topic": "greetings",
+    "level": "A1",
+    "prompt": "Переклади англійською: «Я Анна.»",
+    "prompt_uk": "",
+    "options": [
+      "I am Anna.",
+      "He am Anna.",
+      "I am Anna. every day"
+    ],
+    "answer": "I am Anna.",
+    "explanation_uk": "З I вживаємо am. З he / she / it — is; з you / we / they — are.\nПриклад: I am Anna.",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-greetings-01-fb",
+    "type": "fill_blank",
+    "topic": "greetings",
+    "level": "A1",
+    "prompt": "I ___ Anna.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "am",
+    "accepted": [
+      "Am"
+    ],
+    "explanation_uk": "З I вживаємо am. З he / she / it — is; з you / we / they — are.\nПриклад: I am Anna.",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-greetings-01-build",
+    "type": "build_sentence",
+    "topic": "greetings",
+    "level": "A1",
+    "prompt": "Склади речення: I am Anna.",
+    "prompt_uk": "",
+    "options": [
+      "I",
+      "am",
+      "Anna."
+    ],
+    "answer": "I am Anna.",
+    "explanation_uk": "З I вживаємо am. З he / she / it — is; з you / we / they — are.\nПриклад: I am Anna.",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-family-02-mc",
+    "type": "multiple_choice",
+    "topic": "family",
+    "level": "A1",
+    "prompt": "My sister ___ ten years old.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "am",
+      "is",
+      "are"
+    ],
+    "answer": "is",
+    "explanation_uk": "Вік англійською: be + число + years old. Не кажемо have ten years.\nПриклад: My sister is ten years old.",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-family-02-tr",
+    "type": "translate_choice",
+    "topic": "family",
+    "level": "A1",
+    "prompt": "Переклади англійською: «Моїй сестрі десять років.»",
+    "prompt_uk": "",
+    "options": [
+      "My sister is ten years old.",
+      "My sister are ten years old.",
+      "My sister is ten years old. every day"
+    ],
+    "answer": "My sister is ten years old.",
+    "explanation_uk": "Вік англійською: be + число + years old. Не кажемо have ten years.\nПриклад: My sister is ten years old.",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-family-02-fb",
+    "type": "fill_blank",
+    "topic": "family",
+    "level": "A1",
+    "prompt": "My sister ___ ten years old.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "is",
+    "accepted": [
+      "Is"
+    ],
+    "explanation_uk": "Вік англійською: be + число + years old. Не кажемо have ten years.\nПриклад: My sister is ten years old.",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-family-02-build",
+    "type": "build_sentence",
+    "topic": "family",
+    "level": "A1",
+    "prompt": "Склади речення: My sister is ten years old.",
+    "prompt_uk": "",
+    "options": [
+      "My",
+      "sister",
+      "is",
+      "ten",
+      "years",
+      "old."
+    ],
+    "answer": "My sister is ten years old.",
+    "explanation_uk": "Вік англійською: be + число + years old. Не кажемо have ten years.\nПриклад: My sister is ten years old.",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-food-03-mc",
+    "type": "multiple_choice",
+    "topic": "food",
+    "level": "A1",
+    "prompt": "We ___ apples every day.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "eat",
+      "eats",
+      "eating"
+    ],
+    "answer": "eat",
+    "explanation_uk": "Present Simple описує звички. З I / you / we / they вживаємо звичайну форму дієслова.\nПриклад: We eat apples every day.",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-food-03-tr",
+    "type": "translate_choice",
+    "topic": "food",
+    "level": "A1",
+    "prompt": "Переклади англійською: «Ми їмо яблука щодня.»",
+    "prompt_uk": "",
+    "options": [
+      "We eat apples every day.",
+      "They eat apples every day.",
+      "We eat apples every day. every day"
+    ],
+    "answer": "We eat apples every day.",
+    "explanation_uk": "Present Simple описує звички. З I / you / we / they вживаємо звичайну форму дієслова.\nПриклад: We eat apples every day.",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-food-03-fb",
+    "type": "fill_blank",
+    "topic": "food",
+    "level": "A1",
+    "prompt": "We ___ apples every day.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "eat",
+    "accepted": [
+      "Eat"
+    ],
+    "explanation_uk": "Present Simple описує звички. З I / you / we / they вживаємо звичайну форму дієслова.\nПриклад: We eat apples every day.",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-food-03-build",
+    "type": "build_sentence",
+    "topic": "food",
+    "level": "A1",
+    "prompt": "Склади речення: We eat apples every day.",
+    "prompt_uk": "",
+    "options": [
+      "We",
+      "eat",
+      "apples",
+      "every",
+      "day."
+    ],
+    "answer": "We eat apples every day.",
+    "explanation_uk": "Present Simple описує звички. З I / you / we / they вживаємо звичайну форму дієслова.\nПриклад: We eat apples every day.",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-home-04-mc",
+    "type": "multiple_choice",
+    "topic": "home",
+    "level": "A1",
+    "prompt": "There ___ a lamp in the room.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "is",
+      "are",
+      "am"
+    ],
+    "answer": "is",
+    "explanation_uk": "There is — коли предмет один; there are — коли предметів кілька.\nПриклад: There is a lamp in the room.",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-home-04-tr",
+    "type": "translate_choice",
+    "topic": "home",
+    "level": "A1",
+    "prompt": "Переклади англійською: «У кімнаті є лампа.»",
+    "prompt_uk": "",
+    "options": [
+      "There is a lamp in the room.",
+      "There are a lamp in the room.",
+      "There is a lamp in the room. every day"
+    ],
+    "answer": "There is a lamp in the room.",
+    "explanation_uk": "There is — коли предмет один; there are — коли предметів кілька.\nПриклад: There is a lamp in the room.",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-home-04-fb",
+    "type": "fill_blank",
+    "topic": "home",
+    "level": "A1",
+    "prompt": "There ___ a lamp in the room.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "is",
+    "accepted": [
+      "Is"
+    ],
+    "explanation_uk": "There is — коли предмет один; there are — коли предметів кілька.\nПриклад: There is a lamp in the room.",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-home-04-build",
+    "type": "build_sentence",
+    "topic": "home",
+    "level": "A1",
+    "prompt": "Склади речення: There is a lamp in the room.",
+    "prompt_uk": "",
+    "options": [
+      "There",
+      "is",
+      "a",
+      "lamp",
+      "in",
+      "the",
+      "room."
+    ],
+    "answer": "There is a lamp in the room.",
+    "explanation_uk": "There is — коли предмет один; there are — коли предметів кілька.\nПриклад: There is a lamp in the room.",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-routine-05-mc",
+    "type": "multiple_choice",
+    "topic": "routine",
+    "level": "A1",
+    "prompt": "He ___ up at seven.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "get",
+      "gets",
+      "getting"
+    ],
+    "answer": "gets",
+    "explanation_uk": "У Present Simple з he / she / it додаємо до дієслова -s: get → gets.\nПриклад: He gets up at seven.",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-routine-05-tr",
+    "type": "translate_choice",
+    "topic": "routine",
+    "level": "A1",
+    "prompt": "Переклади англійською: «Він встає о сьомій.»",
+    "prompt_uk": "",
+    "options": [
+      "He gets up at seven.",
+      "He gets up at seven. yesterday",
+      "He gets up at seven. every day"
+    ],
+    "answer": "He gets up at seven.",
+    "explanation_uk": "У Present Simple з he / she / it додаємо до дієслова -s: get → gets.\nПриклад: He gets up at seven.",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-routine-05-fb",
+    "type": "fill_blank",
+    "topic": "routine",
+    "level": "A1",
+    "prompt": "He ___ up at seven.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "gets",
+    "accepted": [
+      "Gets"
+    ],
+    "explanation_uk": "У Present Simple з he / she / it додаємо до дієслова -s: get → gets.\nПриклад: He gets up at seven.",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-routine-05-build",
+    "type": "build_sentence",
+    "topic": "routine",
+    "level": "A1",
+    "prompt": "Склади речення: He gets up at seven.",
+    "prompt_uk": "",
+    "options": [
+      "He",
+      "gets",
+      "up",
+      "at",
+      "seven."
+    ],
+    "answer": "He gets up at seven.",
+    "explanation_uk": "У Present Simple з he / she / it додаємо до дієслова -s: get → gets.\nПриклад: He gets up at seven.",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-school-06-mc",
+    "type": "multiple_choice",
+    "topic": "school",
+    "level": "A1",
+    "prompt": "They ___ English at school.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "study",
+      "studies",
+      "studying"
+    ],
+    "answer": "study",
+    "explanation_uk": "They означає «вони», тому в Present Simple дієслово має звичайну форму без -s.\nПриклад: They study English at school.",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-school-06-tr",
+    "type": "translate_choice",
+    "topic": "school",
+    "level": "A1",
+    "prompt": "Переклади англійською: «Вони вивчають англійську в школі.»",
+    "prompt_uk": "",
+    "options": [
+      "They study English at school.",
+      "They study English at school. yesterday",
+      "They study English at school. every day"
+    ],
+    "answer": "They study English at school.",
+    "explanation_uk": "They означає «вони», тому в Present Simple дієслово має звичайну форму без -s.\nПриклад: They study English at school.",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-school-06-fb",
+    "type": "fill_blank",
+    "topic": "school",
+    "level": "A1",
+    "prompt": "They ___ English at school.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "study",
+    "accepted": [
+      "Study"
+    ],
+    "explanation_uk": "They означає «вони», тому в Present Simple дієслово має звичайну форму без -s.\nПриклад: They study English at school.",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-school-06-build",
+    "type": "build_sentence",
+    "topic": "school",
+    "level": "A1",
+    "prompt": "Склади речення: They study English at school.",
+    "prompt_uk": "",
+    "options": [
+      "They",
+      "study",
+      "English",
+      "at",
+      "school."
+    ],
+    "answer": "They study English at school.",
+    "explanation_uk": "They означає «вони», тому в Present Simple дієслово має звичайну форму без -s.\nПриклад: They study English at school.",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-travel-07-mc",
+    "type": "multiple_choice",
+    "topic": "travel",
+    "level": "A1",
+    "prompt": "I go ___ work by bus.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "to",
+      "at",
+      "in"
+    ],
+    "answer": "to",
+    "explanation_uk": "To показує напрямок: go to work. By передаємо транспорт: by bus, без артикля.\nПриклад: I go to work by bus.",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-travel-07-tr",
+    "type": "translate_choice",
+    "topic": "travel",
+    "level": "A1",
+    "prompt": "Переклади англійською: «Я їжджу на роботу автобусом.»",
+    "prompt_uk": "",
+    "options": [
+      "I go to work by bus.",
+      "He go to work by bus.",
+      "I go to work by bus. every day"
+    ],
+    "answer": "I go to work by bus.",
+    "explanation_uk": "To показує напрямок: go to work. By передаємо транспорт: by bus, без артикля.\nПриклад: I go to work by bus.",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-travel-07-fb",
+    "type": "fill_blank",
+    "topic": "travel",
+    "level": "A1",
+    "prompt": "I go ___ work by bus.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "to",
+    "accepted": [
+      "To"
+    ],
+    "explanation_uk": "To показує напрямок: go to work. By передаємо транспорт: by bus, без артикля.\nПриклад: I go to work by bus.",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-travel-07-build",
+    "type": "build_sentence",
+    "topic": "travel",
+    "level": "A1",
+    "prompt": "Склади речення: I go to work by bus.",
+    "prompt_uk": "",
+    "options": [
+      "I",
+      "go",
+      "to",
+      "work",
+      "by",
+      "bus."
+    ],
+    "answer": "I go to work by bus.",
+    "explanation_uk": "To показує напрямок: go to work. By передаємо транспорт: by bus, без артикля.\nПриклад: I go to work by bus.",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-weather-08-mc",
+    "type": "multiple_choice",
+    "topic": "weather",
+    "level": "A1",
+    "prompt": "It is ___ today.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "sunny",
+      "sun",
+      "sunned"
+    ],
+    "answer": "sunny",
+    "explanation_uk": "Коли говоримо про погоду, англійське речення починаємо з it: It is + прикметник.\nПриклад: It is sunny today.",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-weather-08-tr",
+    "type": "translate_choice",
+    "topic": "weather",
+    "level": "A1",
+    "prompt": "Переклади англійською: «Сьогодні сонячно.»",
+    "prompt_uk": "",
+    "options": [
+      "It is sunny today.",
+      "It are sunny today.",
+      "It is sunny today. every day"
+    ],
+    "answer": "It is sunny today.",
+    "explanation_uk": "Коли говоримо про погоду, англійське речення починаємо з it: It is + прикметник.\nПриклад: It is sunny today.",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-weather-08-fb",
+    "type": "fill_blank",
+    "topic": "weather",
+    "level": "A1",
+    "prompt": "It is ___ today.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "sunny",
+    "accepted": [
+      "Sunny"
+    ],
+    "explanation_uk": "Коли говоримо про погоду, англійське речення починаємо з it: It is + прикметник.\nПриклад: It is sunny today.",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-weather-08-build",
+    "type": "build_sentence",
+    "topic": "weather",
+    "level": "A1",
+    "prompt": "Склади речення: It is sunny today.",
+    "prompt_uk": "",
+    "options": [
+      "It",
+      "is",
+      "sunny",
+      "today."
+    ],
+    "answer": "It is sunny today.",
+    "explanation_uk": "Коли говоримо про погоду, англійське речення починаємо з it: It is + прикметник.\nПриклад: It is sunny today.",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-shopping-09-mc",
+    "type": "multiple_choice",
+    "topic": "shopping",
+    "level": "A1",
+    "prompt": "How ___ are these shoes?",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "much",
+      "many",
+      "often"
+    ],
+    "answer": "much",
+    "explanation_uk": "How much питаємо про ціну. З shoes вживаємо are, бо shoes — множина.\nПриклад: How much are these shoes?",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-shopping-09-tr",
+    "type": "translate_choice",
+    "topic": "shopping",
+    "level": "A1",
+    "prompt": "Переклади англійською: «Скільки коштують ці туфлі?»",
+    "prompt_uk": "",
+    "options": [
+      "How much are these shoes?",
+      "How much is these shoes?",
+      "How much are these shoes? every day"
+    ],
+    "answer": "How much are these shoes?",
+    "explanation_uk": "How much питаємо про ціну. З shoes вживаємо are, бо shoes — множина.\nПриклад: How much are these shoes?",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-shopping-09-fb",
+    "type": "fill_blank",
+    "topic": "shopping",
+    "level": "A1",
+    "prompt": "How ___ are these shoes?",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "much",
+    "accepted": [
+      "Much"
+    ],
+    "explanation_uk": "How much питаємо про ціну. З shoes вживаємо are, бо shoes — множина.\nПриклад: How much are these shoes?",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-shopping-09-build",
+    "type": "build_sentence",
+    "topic": "shopping",
+    "level": "A1",
+    "prompt": "Склади речення: How much are these shoes?",
+    "prompt_uk": "",
+    "options": [
+      "How",
+      "much",
+      "are",
+      "these",
+      "shoes?"
+    ],
+    "answer": "How much are these shoes?",
+    "explanation_uk": "How much питаємо про ціну. З shoes вживаємо are, бо shoes — множина.\nПриклад: How much are these shoes?",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-free_time-10-mc",
+    "type": "multiple_choice",
+    "topic": "free_time",
+    "level": "A1",
+    "prompt": "She can ___ a bike.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "ride",
+      "rides",
+      "riding"
+    ],
+    "answer": "ride",
+    "explanation_uk": "Після can вживаємо дієслово без to і без -s: can ride.\nПриклад: She can ride a bike.",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-free_time-10-tr",
+    "type": "translate_choice",
+    "topic": "free_time",
+    "level": "A1",
+    "prompt": "Переклади англійською: «Вона вміє їздити на велосипеді.»",
+    "prompt_uk": "",
+    "options": [
+      "She can ride a bike.",
+      "She can ride a bike. yesterday",
+      "She can ride a bike. every day"
+    ],
+    "answer": "She can ride a bike.",
+    "explanation_uk": "Після can вживаємо дієслово без to і без -s: can ride.\nПриклад: She can ride a bike.",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-free_time-10-fb",
+    "type": "fill_blank",
+    "topic": "free_time",
+    "level": "A1",
+    "prompt": "She can ___ a bike.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "ride",
+    "accepted": [
+      "Ride"
+    ],
+    "explanation_uk": "Після can вживаємо дієслово без to і без -s: can ride.\nПриклад: She can ride a bike.",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-free_time-10-build",
+    "type": "build_sentence",
+    "topic": "free_time",
+    "level": "A1",
+    "prompt": "Склади речення: She can ride a bike.",
+    "prompt_uk": "",
+    "options": [
+      "She",
+      "can",
+      "ride",
+      "a",
+      "bike."
+    ],
+    "answer": "She can ride a bike.",
+    "explanation_uk": "Після can вживаємо дієслово без to і без -s: can ride.\nПриклад: She can ride a bike.",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-greetings-01-05-neg",
+    "type": "multiple_choice",
+    "topic": "greetings",
+    "level": "A1",
+    "prompt": "Choose the negative form: am",
+    "prompt_uk": "",
+    "options": [
+      "I am not Anna.",
+      "am",
+      "Am I Anna?"
+    ],
+    "answer": "I am not Anna.",
+    "explanation_uk": "Щоб заперечити з be, постав not після нього. Is not часто скорочують до isn't.\nПриклад: I am not Anna.",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-greetings-01-06-trneg",
+    "type": "translate_choice",
+    "topic": "greetings",
+    "level": "A1",
+    "prompt": "Translate into English: «Я не Анна.»",
+    "prompt_uk": "",
+    "options": [
+      "I am not Anna.",
+      "am",
+      "Am I Anna?"
+    ],
+    "answer": "I am not Anna.",
+    "explanation_uk": "Щоб заперечити з be, постав not після нього. Is not часто скорочують до isn't.\nПриклад: I am not Anna.",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-greetings-01-07-fbneg",
+    "type": "fill_blank",
+    "topic": "greetings",
+    "level": "A1",
+    "prompt": "I ___ Anna.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "am not",
+    "accepted": [
+      "am not"
+    ],
+    "explanation_uk": "Щоб заперечити з be, постав not після нього. Is not часто скорочують до isn't.\nПриклад: I am not Anna.",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-greetings-01-08-buildneg",
+    "type": "build_sentence",
+    "topic": "greetings",
+    "level": "A1",
+    "prompt": "Build the negative sentence: Я не Анна.",
+    "prompt_uk": "",
+    "options": [
+      "I",
+      "am",
+      "not",
+      "Anna."
+    ],
+    "answer": "I am not Anna.",
+    "explanation_uk": "Щоб заперечити з be, постав not після нього. Is not часто скорочують до isn't.\nПриклад: I am not Anna.",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-greetings-01-09-qmc",
+    "type": "multiple_choice",
+    "topic": "greetings",
+    "level": "A1",
+    "prompt": "Choose the correct question for: am",
+    "prompt_uk": "",
+    "options": [
+      "Am I Anna?",
+      "am",
+      "I am not Anna."
+    ],
+    "answer": "Am I Anna?",
+    "explanation_uk": "У запитанні з be постав am / is / are перед підметом.\nПриклад: Am I Anna?",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-greetings-01-10-qtr",
+    "type": "translate_choice",
+    "topic": "greetings",
+    "level": "A1",
+    "prompt": "Translate into English: «Я Анна?»",
+    "prompt_uk": "",
+    "options": [
+      "Am I Anna?",
+      "I am not Anna.",
+      "am"
+    ],
+    "answer": "Am I Anna?",
+    "explanation_uk": "У запитанні з be постав am / is / are перед підметом.\nПриклад: Am I Anna?",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-family-02-05-neg",
+    "type": "multiple_choice",
+    "topic": "family",
+    "level": "A1",
+    "prompt": "Choose the negative form: is",
+    "prompt_uk": "",
+    "options": [
+      "My sister isn't ten years old.",
+      "is",
+      "Is my sister ten years old?"
+    ],
+    "answer": "My sister isn't ten years old.",
+    "explanation_uk": "Not ставимо після is: is not або isn't.\nПриклад: My sister isn't ten years old.",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-family-02-06-trneg",
+    "type": "translate_choice",
+    "topic": "family",
+    "level": "A1",
+    "prompt": "Translate into English: «Моїй сестрі не десять років.»",
+    "prompt_uk": "",
+    "options": [
+      "My sister isn't ten years old.",
+      "is",
+      "Is my sister ten years old?"
+    ],
+    "answer": "My sister isn't ten years old.",
+    "explanation_uk": "Not ставимо після is: is not або isn't.\nПриклад: My sister isn't ten years old.",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-family-02-07-fbneg",
+    "type": "fill_blank",
+    "topic": "family",
+    "level": "A1",
+    "prompt": "My sister ___ ten years old.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "isn't",
+    "accepted": [
+      "isn't"
+    ],
+    "explanation_uk": "Not ставимо після is: is not або isn't.\nПриклад: My sister isn't ten years old.",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-family-02-08-buildneg",
+    "type": "build_sentence",
+    "topic": "family",
+    "level": "A1",
+    "prompt": "Build the negative sentence: Моїй сестрі не десять років.",
+    "prompt_uk": "",
+    "options": [
+      "My",
+      "sister",
+      "isn't",
+      "ten",
+      "years",
+      "old."
+    ],
+    "answer": "My sister isn't ten years old.",
+    "explanation_uk": "Not ставимо після is: is not або isn't.\nПриклад: My sister isn't ten years old.",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-family-02-09-qmc",
+    "type": "multiple_choice",
+    "topic": "family",
+    "level": "A1",
+    "prompt": "Choose the correct question for: is",
+    "prompt_uk": "",
+    "options": [
+      "Is my sister ten years old?",
+      "is",
+      "My sister isn't ten years old."
+    ],
+    "answer": "Is my sister ten years old?",
+    "explanation_uk": "Для запитання перенеси is перед my sister: Is my sister…?\nПриклад: Is my sister ten years old?",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-family-02-10-qtr",
+    "type": "translate_choice",
+    "topic": "family",
+    "level": "A1",
+    "prompt": "Translate into English: «Моїй сестрі десять років?»",
+    "prompt_uk": "",
+    "options": [
+      "Is my sister ten years old?",
+      "My sister isn't ten years old.",
+      "is"
+    ],
+    "answer": "Is my sister ten years old?",
+    "explanation_uk": "Для запитання перенеси is перед my sister: Is my sister…?\nПриклад: Is my sister ten years old?",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-food-03-05-neg",
+    "type": "multiple_choice",
+    "topic": "food",
+    "level": "A1",
+    "prompt": "Choose the negative form: eat",
+    "prompt_uk": "",
+    "options": [
+      "We don't eat apples every day.",
+      "eat",
+      "Do we eat apples every day?"
+    ],
+    "answer": "We don't eat apples every day.",
+    "explanation_uk": "У запереченні з I / you / we / they вживаємо don't + дієслово без змін.\nПриклад: We don't eat apples every day.",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-food-03-06-trneg",
+    "type": "translate_choice",
+    "topic": "food",
+    "level": "A1",
+    "prompt": "Translate into English: «Ми не їмо яблука щодня.»",
+    "prompt_uk": "",
+    "options": [
+      "We don't eat apples every day.",
+      "eat",
+      "Do we eat apples every day?"
+    ],
+    "answer": "We don't eat apples every day.",
+    "explanation_uk": "У запереченні з I / you / we / they вживаємо don't + дієслово без змін.\nПриклад: We don't eat apples every day.",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-food-03-07-fbneg",
+    "type": "fill_blank",
+    "topic": "food",
+    "level": "A1",
+    "prompt": "We ___ apples every day.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "don't",
+    "accepted": [
+      "don't"
+    ],
+    "explanation_uk": "У запереченні з I / you / we / they вживаємо don't + дієслово без змін.\nПриклад: We don't eat apples every day.",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-food-03-08-buildneg",
+    "type": "build_sentence",
+    "topic": "food",
+    "level": "A1",
+    "prompt": "Build the negative sentence: Ми не їмо яблука щодня.",
+    "prompt_uk": "",
+    "options": [
+      "We",
+      "don't",
+      "eat",
+      "apples",
+      "every",
+      "day."
+    ],
+    "answer": "We don't eat apples every day.",
+    "explanation_uk": "У запереченні з I / you / we / they вживаємо don't + дієслово без змін.\nПриклад: We don't eat apples every day.",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-food-03-09-qmc",
+    "type": "multiple_choice",
+    "topic": "food",
+    "level": "A1",
+    "prompt": "Choose the correct question for: eat",
+    "prompt_uk": "",
+    "options": [
+      "Do we eat apples every day?",
+      "eat",
+      "We don't eat apples every day."
+    ],
+    "answer": "Do we eat apples every day?",
+    "explanation_uk": "У запитанні ставимо Do + I / you / we / they + дієслово.\nПриклад: Do we eat apples every day?",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-food-03-10-qtr",
+    "type": "translate_choice",
+    "topic": "food",
+    "level": "A1",
+    "prompt": "Translate into English: «Ми їмо яблука щодня?»",
+    "prompt_uk": "",
+    "options": [
+      "Do we eat apples every day?",
+      "We don't eat apples every day.",
+      "eat"
+    ],
+    "answer": "Do we eat apples every day?",
+    "explanation_uk": "У запитанні ставимо Do + I / you / we / they + дієслово.\nПриклад: Do we eat apples every day?",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-home-04-05-neg",
+    "type": "multiple_choice",
+    "topic": "home",
+    "level": "A1",
+    "prompt": "Choose the negative form: is",
+    "prompt_uk": "",
+    "options": [
+      "There isn't a lamp in the room.",
+      "is",
+      "Is there a lamp in the room?"
+    ],
+    "answer": "There isn't a lamp in the room.",
+    "explanation_uk": "Для однієї речі: there is not або скорочено there isn't.\nПриклад: There isn't a lamp in the room.",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-home-04-06-trneg",
+    "type": "translate_choice",
+    "topic": "home",
+    "level": "A1",
+    "prompt": "Translate into English: «У кімнаті немає лампи.»",
+    "prompt_uk": "",
+    "options": [
+      "There isn't a lamp in the room.",
+      "is",
+      "Is there a lamp in the room?"
+    ],
+    "answer": "There isn't a lamp in the room.",
+    "explanation_uk": "Для однієї речі: there is not або скорочено there isn't.\nПриклад: There isn't a lamp in the room.",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-home-04-07-fbneg",
+    "type": "fill_blank",
+    "topic": "home",
+    "level": "A1",
+    "prompt": "There ___ a lamp in the room.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "isn't",
+    "accepted": [
+      "isn't"
+    ],
+    "explanation_uk": "Для однієї речі: there is not або скорочено there isn't.\nПриклад: There isn't a lamp in the room.",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-home-04-08-buildneg",
+    "type": "build_sentence",
+    "topic": "home",
+    "level": "A1",
+    "prompt": "Build the negative sentence: У кімнаті немає лампи.",
+    "prompt_uk": "",
+    "options": [
+      "There",
+      "isn't",
+      "a",
+      "lamp",
+      "in",
+      "the",
+      "room."
+    ],
+    "answer": "There isn't a lamp in the room.",
+    "explanation_uk": "Для однієї речі: there is not або скорочено there isn't.\nПриклад: There isn't a lamp in the room.",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-home-04-09-qmc",
+    "type": "multiple_choice",
+    "topic": "home",
+    "level": "A1",
+    "prompt": "Choose the correct question for: is",
+    "prompt_uk": "",
+    "options": [
+      "Is there a lamp in the room?",
+      "is",
+      "There isn't a lamp in the room."
+    ],
+    "answer": "Is there a lamp in the room?",
+    "explanation_uk": "У запитанні is переходить перед there: Is there…? Для множини: Are there…?\nПриклад: Is there a lamp in the room?",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-home-04-10-qtr",
+    "type": "translate_choice",
+    "topic": "home",
+    "level": "A1",
+    "prompt": "Translate into English: «У кімнаті є лампа?»",
+    "prompt_uk": "",
+    "options": [
+      "Is there a lamp in the room?",
+      "There isn't a lamp in the room.",
+      "is"
+    ],
+    "answer": "Is there a lamp in the room?",
+    "explanation_uk": "У запитанні is переходить перед there: Is there…? Для множини: Are there…?\nПриклад: Is there a lamp in the room?",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-routine-05-05-neg",
+    "type": "multiple_choice",
+    "topic": "routine",
+    "level": "A1",
+    "prompt": "Choose the negative form: gets",
+    "prompt_uk": "",
+    "options": [
+      "He doesn't get up at seven.",
+      "gets",
+      "Does he get up at seven?"
+    ],
+    "answer": "He doesn't get up at seven.",
+    "explanation_uk": "Після doesn't дієслово повертається до звичайної форми: doesn't get, не doesn't gets.\nПриклад: He doesn't get up at seven.",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-routine-05-06-trneg",
+    "type": "translate_choice",
+    "topic": "routine",
+    "level": "A1",
+    "prompt": "Translate into English: «Він не встає о сьомій.»",
+    "prompt_uk": "",
+    "options": [
+      "He doesn't get up at seven.",
+      "gets",
+      "Does he get up at seven?"
+    ],
+    "answer": "He doesn't get up at seven.",
+    "explanation_uk": "Після doesn't дієслово повертається до звичайної форми: doesn't get, не doesn't gets.\nПриклад: He doesn't get up at seven.",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-routine-05-07-fbneg",
+    "type": "fill_blank",
+    "topic": "routine",
+    "level": "A1",
+    "prompt": "He ___ up at seven.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "doesn't",
+    "accepted": [
+      "doesn't"
+    ],
+    "explanation_uk": "Після doesn't дієслово повертається до звичайної форми: doesn't get, не doesn't gets.\nПриклад: He doesn't get up at seven.",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-routine-05-08-buildneg",
+    "type": "build_sentence",
+    "topic": "routine",
+    "level": "A1",
+    "prompt": "Build the negative sentence: Він не встає о сьомій.",
+    "prompt_uk": "",
+    "options": [
+      "He",
+      "doesn't",
+      "get",
+      "up",
+      "at",
+      "seven."
+    ],
+    "answer": "He doesn't get up at seven.",
+    "explanation_uk": "Після doesn't дієслово повертається до звичайної форми: doesn't get, не doesn't gets.\nПриклад: He doesn't get up at seven.",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-routine-05-09-qmc",
+    "type": "multiple_choice",
+    "topic": "routine",
+    "level": "A1",
+    "prompt": "Choose the correct question for: gets",
+    "prompt_uk": "",
+    "options": [
+      "Does he get up at seven?",
+      "gets",
+      "He doesn't get up at seven."
+    ],
+    "answer": "Does he get up at seven?",
+    "explanation_uk": "У запитанні: Does + he / she / it + дієслово без -s.\nПриклад: Does he get up at seven?",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-routine-05-10-qtr",
+    "type": "translate_choice",
+    "topic": "routine",
+    "level": "A1",
+    "prompt": "Translate into English: «Він встає о сьомій?»",
+    "prompt_uk": "",
+    "options": [
+      "Does he get up at seven?",
+      "He doesn't get up at seven.",
+      "gets"
+    ],
+    "answer": "Does he get up at seven?",
+    "explanation_uk": "У запитанні: Does + he / she / it + дієслово без -s.\nПриклад: Does he get up at seven?",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-school-06-05-neg",
+    "type": "multiple_choice",
+    "topic": "school",
+    "level": "A1",
+    "prompt": "Choose the negative form: study",
+    "prompt_uk": "",
+    "options": [
+      "They don't study English at school.",
+      "study",
+      "Do they study English at school?"
+    ],
+    "answer": "They don't study English at school.",
+    "explanation_uk": "З they вживаємо don't + звичайне дієслово: don't study.\nПриклад: They don't study English at school.",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-school-06-06-trneg",
+    "type": "translate_choice",
+    "topic": "school",
+    "level": "A1",
+    "prompt": "Translate into English: «Вони не вивчають англійську в школі.»",
+    "prompt_uk": "",
+    "options": [
+      "They don't study English at school.",
+      "study",
+      "Do they study English at school?"
+    ],
+    "answer": "They don't study English at school.",
+    "explanation_uk": "З they вживаємо don't + звичайне дієслово: don't study.\nПриклад: They don't study English at school.",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-school-06-07-fbneg",
+    "type": "fill_blank",
+    "topic": "school",
+    "level": "A1",
+    "prompt": "They ___ English at school.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "don't",
+    "accepted": [
+      "don't"
+    ],
+    "explanation_uk": "З they вживаємо don't + звичайне дієслово: don't study.\nПриклад: They don't study English at school.",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-school-06-08-buildneg",
+    "type": "build_sentence",
+    "topic": "school",
+    "level": "A1",
+    "prompt": "Build the negative sentence: Вони не вивчають англійську в школі.",
+    "prompt_uk": "",
+    "options": [
+      "They",
+      "don't",
+      "study",
+      "English",
+      "at",
+      "school."
+    ],
+    "answer": "They don't study English at school.",
+    "explanation_uk": "З they вживаємо don't + звичайне дієслово: don't study.\nПриклад: They don't study English at school.",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-school-06-09-qmc",
+    "type": "multiple_choice",
+    "topic": "school",
+    "level": "A1",
+    "prompt": "Choose the correct question for: study",
+    "prompt_uk": "",
+    "options": [
+      "Do they study English at school?",
+      "study",
+      "They don't study English at school."
+    ],
+    "answer": "Do they study English at school?",
+    "explanation_uk": "У запитанні з they вживаємо Do + they + звичайне дієслово.\nПриклад: Do they study English at school?",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-school-06-10-qtr",
+    "type": "translate_choice",
+    "topic": "school",
+    "level": "A1",
+    "prompt": "Translate into English: «Вони вивчають англійську в школі?»",
+    "prompt_uk": "",
+    "options": [
+      "Do they study English at school?",
+      "They don't study English at school.",
+      "study"
+    ],
+    "answer": "Do they study English at school?",
+    "explanation_uk": "У запитанні з they вживаємо Do + they + звичайне дієслово.\nПриклад: Do they study English at school?",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-travel-07-05-neg",
+    "type": "multiple_choice",
+    "topic": "travel",
+    "level": "A1",
+    "prompt": "Choose the negative form: to",
+    "prompt_uk": "",
+    "options": [
+      "I don't go to work by bus.",
+      "to",
+      "Do I go to work by bus?"
+    ],
+    "answer": "I don't go to work by bus.",
+    "explanation_uk": "У запереченні з I вживаємо don't + дієслово: don't go.\nПриклад: I don't go to work by bus.",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-travel-07-06-trneg",
+    "type": "translate_choice",
+    "topic": "travel",
+    "level": "A1",
+    "prompt": "Translate into English: «Я не їжджу на роботу автобусом.»",
+    "prompt_uk": "",
+    "options": [
+      "I don't go to work by bus.",
+      "to",
+      "Do I go to work by bus?"
+    ],
+    "answer": "I don't go to work by bus.",
+    "explanation_uk": "У запереченні з I вживаємо don't + дієслово: don't go.\nПриклад: I don't go to work by bus.",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-travel-07-07-fbneg",
+    "type": "fill_blank",
+    "topic": "travel",
+    "level": "A1",
+    "prompt": "I ___ to work by bus.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "don't",
+    "accepted": [
+      "don't"
+    ],
+    "explanation_uk": "У запереченні з I вживаємо don't + дієслово: don't go.\nПриклад: I don't go to work by bus.",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-travel-07-08-buildneg",
+    "type": "build_sentence",
+    "topic": "travel",
+    "level": "A1",
+    "prompt": "Build the negative sentence: Я не їжджу на роботу автобусом.",
+    "prompt_uk": "",
+    "options": [
+      "I",
+      "don't",
+      "go",
+      "to",
+      "work",
+      "by",
+      "bus."
+    ],
+    "answer": "I don't go to work by bus.",
+    "explanation_uk": "У запереченні з I вживаємо don't + дієслово: don't go.\nПриклад: I don't go to work by bus.",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-travel-07-09-qmc",
+    "type": "multiple_choice",
+    "topic": "travel",
+    "level": "A1",
+    "prompt": "Choose the correct question for: to",
+    "prompt_uk": "",
+    "options": [
+      "Do I go to work by bus?",
+      "to",
+      "I don't go to work by bus."
+    ],
+    "answer": "Do I go to work by bus?",
+    "explanation_uk": "У запитанні з I ставимо Do на початок: Do I go…?\nПриклад: Do I go to work by bus?",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-travel-07-10-qtr",
+    "type": "translate_choice",
+    "topic": "travel",
+    "level": "A1",
+    "prompt": "Translate into English: «Я їжджу на роботу автобусом?»",
+    "prompt_uk": "",
+    "options": [
+      "Do I go to work by bus?",
+      "I don't go to work by bus.",
+      "to"
+    ],
+    "answer": "Do I go to work by bus?",
+    "explanation_uk": "У запитанні з I ставимо Do на початок: Do I go…?\nПриклад: Do I go to work by bus?",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-weather-08-05-neg",
+    "type": "multiple_choice",
+    "topic": "weather",
+    "level": "A1",
+    "prompt": "Choose the negative form: sunny",
+    "prompt_uk": "",
+    "options": [
+      "It isn't sunny today.",
+      "sunny",
+      "Is it sunny today?"
+    ],
+    "answer": "It isn't sunny today.",
+    "explanation_uk": "Заперечення: It is not або It isn't + прикметник.\nПриклад: It isn't sunny today.",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-weather-08-06-trneg",
+    "type": "translate_choice",
+    "topic": "weather",
+    "level": "A1",
+    "prompt": "Translate into English: «Сьогодні не сонячно.»",
+    "prompt_uk": "",
+    "options": [
+      "It isn't sunny today.",
+      "sunny",
+      "Is it sunny today?"
+    ],
+    "answer": "It isn't sunny today.",
+    "explanation_uk": "Заперечення: It is not або It isn't + прикметник.\nПриклад: It isn't sunny today.",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-weather-08-07-fbneg",
+    "type": "fill_blank",
+    "topic": "weather",
+    "level": "A1",
+    "prompt": "It ___ sunny today.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "isn't",
+    "accepted": [
+      "isn't"
+    ],
+    "explanation_uk": "Заперечення: It is not або It isn't + прикметник.\nПриклад: It isn't sunny today.",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-weather-08-08-buildneg",
+    "type": "build_sentence",
+    "topic": "weather",
+    "level": "A1",
+    "prompt": "Build the negative sentence: Сьогодні не сонячно.",
+    "prompt_uk": "",
+    "options": [
+      "It",
+      "isn't",
+      "sunny",
+      "today."
+    ],
+    "answer": "It isn't sunny today.",
+    "explanation_uk": "Заперечення: It is not або It isn't + прикметник.\nПриклад: It isn't sunny today.",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-weather-08-09-qmc",
+    "type": "multiple_choice",
+    "topic": "weather",
+    "level": "A1",
+    "prompt": "Choose the correct question for: sunny",
+    "prompt_uk": "",
+    "options": [
+      "Is it sunny today?",
+      "sunny",
+      "It isn't sunny today."
+    ],
+    "answer": "Is it sunny today?",
+    "explanation_uk": "У запитанні is стає першим: Is it sunny?\nПриклад: Is it sunny today?",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-weather-08-10-qtr",
+    "type": "translate_choice",
+    "topic": "weather",
+    "level": "A1",
+    "prompt": "Translate into English: «Сьогодні сонячно?»",
+    "prompt_uk": "",
+    "options": [
+      "Is it sunny today?",
+      "It isn't sunny today.",
+      "sunny"
+    ],
+    "answer": "Is it sunny today?",
+    "explanation_uk": "У запитанні is стає першим: Is it sunny?\nПриклад: Is it sunny today?",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-shopping-09-05-neg",
+    "type": "multiple_choice",
+    "topic": "shopping",
+    "level": "A1",
+    "prompt": "Choose the negative form: much",
+    "prompt_uk": "",
+    "options": [
+      "These shoes aren't expensive.",
+      "much",
+      "Are these shoes expensive?"
+    ],
+    "answer": "These shoes aren't expensive.",
+    "explanation_uk": "Щоб сказати, що взуття не дороге: shoes + are not / aren't + прикметник.\nПриклад: These shoes aren't expensive.",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-shopping-09-06-trneg",
+    "type": "translate_choice",
+    "topic": "shopping",
+    "level": "A1",
+    "prompt": "Translate into English: «Ці туфлі недорогі.»",
+    "prompt_uk": "",
+    "options": [
+      "These shoes aren't expensive.",
+      "much",
+      "Are these shoes expensive?"
+    ],
+    "answer": "These shoes aren't expensive.",
+    "explanation_uk": "Щоб сказати, що взуття не дороге: shoes + are not / aren't + прикметник.\nПриклад: These shoes aren't expensive.",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-shopping-09-07-fbneg",
+    "type": "fill_blank",
+    "topic": "shopping",
+    "level": "A1",
+    "prompt": "These shoes ___ expensive.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "aren't",
+    "accepted": [
+      "aren't"
+    ],
+    "explanation_uk": "Щоб сказати, що взуття не дороге: shoes + are not / aren't + прикметник.\nПриклад: These shoes aren't expensive.",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-shopping-09-08-buildneg",
+    "type": "build_sentence",
+    "topic": "shopping",
+    "level": "A1",
+    "prompt": "Build the negative sentence: Ці туфлі недорогі.",
+    "prompt_uk": "",
+    "options": [
+      "These",
+      "shoes",
+      "aren't",
+      "expensive."
+    ],
+    "answer": "These shoes aren't expensive.",
+    "explanation_uk": "Щоб сказати, що взуття не дороге: shoes + are not / aren't + прикметник.\nПриклад: These shoes aren't expensive.",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-shopping-09-09-qmc",
+    "type": "multiple_choice",
+    "topic": "shopping",
+    "level": "A1",
+    "prompt": "Choose the correct question for: much",
+    "prompt_uk": "",
+    "options": [
+      "Are these shoes expensive?",
+      "much",
+      "These shoes aren't expensive."
+    ],
+    "answer": "Are these shoes expensive?",
+    "explanation_uk": "How much питає про ціну; how many — про кількість. У запитанні про ціну з shoes кажемо are.\nПриклад: Are these shoes expensive?",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-shopping-09-10-qtr",
+    "type": "translate_choice",
+    "topic": "shopping",
+    "level": "A1",
+    "prompt": "Translate into English: «Ці туфлі дорогі?»",
+    "prompt_uk": "",
+    "options": [
+      "Are these shoes expensive?",
+      "These shoes aren't expensive.",
+      "much"
+    ],
+    "answer": "Are these shoes expensive?",
+    "explanation_uk": "How much питає про ціну; how many — про кількість. У запитанні про ціну з shoes кажемо are.\nПриклад: Are these shoes expensive?",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-free_time-10-05-neg",
+    "type": "multiple_choice",
+    "topic": "free_time",
+    "level": "A1",
+    "prompt": "Choose the negative form: ride",
+    "prompt_uk": "",
+    "options": [
+      "She can't ride a bike.",
+      "ride",
+      "Can she ride a bike?"
+    ],
+    "answer": "She can't ride a bike.",
+    "explanation_uk": "Заперечення: cannot або can't + звичайне дієслово.\nПриклад: She can't ride a bike.",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-free_time-10-06-trneg",
+    "type": "translate_choice",
+    "topic": "free_time",
+    "level": "A1",
+    "prompt": "Translate into English: «Вона не вміє їздити на велосипеді.»",
+    "prompt_uk": "",
+    "options": [
+      "She can't ride a bike.",
+      "ride",
+      "Can she ride a bike?"
+    ],
+    "answer": "She can't ride a bike.",
+    "explanation_uk": "Заперечення: cannot або can't + звичайне дієслово.\nПриклад: She can't ride a bike.",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-free_time-10-07-fbneg",
+    "type": "fill_blank",
+    "topic": "free_time",
+    "level": "A1",
+    "prompt": "She ___ ride a bike.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "can't",
+    "accepted": [
+      "can't"
+    ],
+    "explanation_uk": "Заперечення: cannot або can't + звичайне дієслово.\nПриклад: She can't ride a bike.",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-free_time-10-08-buildneg",
+    "type": "build_sentence",
+    "topic": "free_time",
+    "level": "A1",
+    "prompt": "Build the negative sentence: Вона не вміє їздити на велосипеді.",
+    "prompt_uk": "",
+    "options": [
+      "She",
+      "can't",
+      "ride",
+      "a",
+      "bike."
+    ],
+    "answer": "She can't ride a bike.",
+    "explanation_uk": "Заперечення: cannot або can't + звичайне дієслово.\nПриклад: She can't ride a bike.",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-free_time-10-09-qmc",
+    "type": "multiple_choice",
+    "topic": "free_time",
+    "level": "A1",
+    "prompt": "Choose the correct question for: ride",
+    "prompt_uk": "",
+    "options": [
+      "Can she ride a bike?",
+      "ride",
+      "She can't ride a bike."
+    ],
+    "answer": "Can she ride a bike?",
+    "explanation_uk": "У запитанні can ставимо перед підметом: Can she ride…?\nПриклад: Can she ride a bike?",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A1-free_time-10-10-qtr",
+    "type": "translate_choice",
+    "topic": "free_time",
+    "level": "A1",
+    "prompt": "Translate into English: «Вона вміє їздити на велосипеді?»",
+    "prompt_uk": "",
+    "options": [
+      "Can she ride a bike?",
+      "She can't ride a bike.",
+      "ride"
+    ],
+    "answer": "Can she ride a bike?",
+    "explanation_uk": "У запитанні can ставимо перед підметом: Can she ride…?\nПриклад: Can she ride a bike?",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  }
+]

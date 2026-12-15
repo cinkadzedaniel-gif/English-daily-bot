@@ -1,10 +1,10 @@
 from aiogram import Router, F
 from aiogram.types import CallbackQuery, Message
 from keyboards.inline import start, goal_keyb, level_eng, level_keyb, LEVELS, daily_goal_keyb, DAILY_GOALS, confirm_registration_keyb
-from keyboards.reply import main_keyb
 from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 import html
+import database
 
 
 reg_router = Router()
@@ -40,6 +40,7 @@ async def start_reg(call: CallbackQuery):
     "Почнімо! 🚀"
 )
     await call.message.edit_text(REGISTRATION_START_TEXT, parse_mode = "HTML", reply_markup = start())
+    await call.answer()
 
 
 
@@ -54,6 +55,7 @@ async def pochinmo(callback:CallbackQuery, state: FSMContext):
 
     await callback.message.edit_text(ASK_NAME_TEXT, parse_mode = "HTML") 
     await state.set_state(Regist.waiting_name)
+    await callback.answer()
 
 
 def check_name(name: str) -> bool:
@@ -98,7 +100,8 @@ async def waiting_name(message:Message, state: FSMContext):
 
 @reg_router.callback_query(Regist.waiting_goal)
 async def waiting_goal(callback: CallbackQuery, state:FSMContext):
-
+    if callback.data not in GOALS:
+        await callback.answer("Обери варіант зі списку.",show_alert=True); return
     goal = GOALS[callback.data]
 
     await state.update_data(goal=goal)
@@ -165,8 +168,6 @@ async def level_handler(
     # Зберігаємо вибраний рівень
     await state.update_data(level=level_code)
 
-
-    level_name = LEVELS[level_code]
 
     # Переходимо до наступного кроку реєстрації
     await state.set_state(Regist.waitng_daily_goal)
@@ -258,6 +259,10 @@ async def confirm_registration_handler(
 
     # Отримуємо ім'я
     name = html.escape(data["name"])
+    goal = data.get("goal", "Для себе")
+    level = data.get("level", "A1")
+    daily_goal = int(data.get("daily_goal", "10"))
+    database.save_profile(callback.from_user.id, data["name"], goal, level, daily_goal)
 
     # Формуємо повідомлення
     text = REGISTRATION_SUCCESS_TEXT.format(name=name)
@@ -266,9 +271,10 @@ async def confirm_registration_handler(
     await state.clear()
 
     # Відправляємо повідомлення та показуємо меню
+    from routers.menu import menu_kb
     await callback.message.answer(
         text,
-        reply_markup=main_keyb(),
+        reply_markup=menu_kb(),
         parse_mode="HTML"
     )
 

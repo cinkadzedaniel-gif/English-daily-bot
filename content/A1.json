@@ -1,0 +1,2016 @@
+[
+  {
+    "prompt": "Hello! My ___ is Olha.",
+    "options": [
+      "name",
+      "age",
+      "city"
+    ],
+    "answer": "name",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "My name is… — звичний спосіб назватися.\nПриклад: Hello! My name is Olha.",
+    "id": "A1-greetings-011",
+    "topic": "greetings",
+    "level": "A1",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/greetings.png"
+  },
+  {
+    "prompt": "Translate into English: «Приємно познайомитися.»",
+    "options": [
+      "Nice to meet you.",
+      "Good night.",
+      "See you tomorrow."
+    ],
+    "answer": "Nice to meet you.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Nice to meet you кажемо під час знайомства.\nПриклад: Nice to meet you.",
+    "id": "A1-greetings-012",
+    "topic": "greetings",
+    "level": "A1",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/greetings.png"
+  },
+  {
+    "prompt": "Good ___!",
+    "answer": "morning",
+    "accepted": [
+      "morning"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "У ранковому привітанні кажемо Good morning.\nПриклад: Good morning!",
+    "id": "A1-greetings-013",
+    "topic": "greetings",
+    "level": "A1",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/greetings.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Як справи сьогодні?»",
+    "options": [
+      "How",
+      "are",
+      "you",
+      "today?"
+    ],
+    "answer": "How are you today?",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Запитання How are you? означає «Як справи?».\nПриклад: How are you today?",
+    "id": "A1-greetings-014",
+    "topic": "greetings",
+    "level": "A1",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/greetings.png"
+  },
+  {
+    "prompt": "I am from Ukraine. ___ are you from?",
+    "options": [
+      "Where",
+      "Who",
+      "When"
+    ],
+    "answer": "Where",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Where питає про місце: Where are you from?\nПриклад: I am from Ukraine. Where are you from?",
+    "id": "A1-greetings-015",
+    "topic": "greetings",
+    "level": "A1",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/greetings.png"
+  },
+  {
+    "prompt": "Translate into English: «До побачення!»",
+    "options": [
+      "Goodbye!",
+      "Good morning!",
+      "Thank you!"
+    ],
+    "answer": "Goodbye!",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Goodbye — нейтральне прощання.\nПриклад: Goodbye!",
+    "id": "A1-greetings-016",
+    "topic": "greetings",
+    "level": "A1",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/greetings.png"
+  },
+  {
+    "prompt": "Nice to ___ you.",
+    "answer": "meet",
+    "accepted": [
+      "meet"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Після Nice to в цій фразі вживаємо meet: Nice to meet you.\nПриклад: Nice to meet you.",
+    "id": "A1-greetings-017",
+    "topic": "greetings",
+    "level": "A1",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/greetings.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Це моя подруга Кейт.»",
+    "options": [
+      "This",
+      "is",
+      "my",
+      "friend",
+      "Kate."
+    ],
+    "answer": "This is my friend Kate.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "This is представляє людину: This is my friend.\nПриклад: This is my friend Kate.",
+    "id": "A1-greetings-018",
+    "topic": "greetings",
+    "level": "A1",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/greetings.png"
+  },
+  {
+    "prompt": "How old are you?",
+    "options": [
+      "I am ten years old.",
+      "I have ten years.",
+      "I am ten year."
+    ],
+    "answer": "I am ten years old.",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Про вік англійською кажемо be + число + years old.\nПриклад: I am ten years old.",
+    "id": "A1-greetings-019",
+    "topic": "greetings",
+    "level": "A1",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/greetings.png"
+  },
+  {
+    "prompt": "Translate into English: «Мене звати Данило.»",
+    "options": [
+      "My name is Danylo.",
+      "I am from Danylo.",
+      "My age is Danylo."
+    ],
+    "answer": "My name is Danylo.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "My name is… означає «Мене звати…».\nПриклад: My name is Danylo.",
+    "id": "A1-greetings-020",
+    "topic": "greetings",
+    "level": "A1",
+    "tags": [
+      "greetings"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/greetings.png"
+  },
+  {
+    "prompt": "My mother's brother is my ___.",
+    "options": [
+      "uncle",
+      "cousin",
+      "nephew"
+    ],
+    "answer": "uncle",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Uncle — брат мами або тата; cousin — двоюрідний брат чи сестра.\nПриклад: My mother's brother is my uncle.",
+    "id": "A1-family-011",
+    "topic": "family",
+    "level": "A1",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/family.png"
+  },
+  {
+    "prompt": "Translate into English: «У мене є два брати.»",
+    "options": [
+      "I have two brothers.",
+      "I am two brothers.",
+      "I has two brother."
+    ],
+    "answer": "I have two brothers.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "I have означає «у мене є»; після two іменник має форму множини brothers.\nПриклад: I have two brothers.",
+    "id": "A1-family-012",
+    "topic": "family",
+    "level": "A1",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/family.png"
+  },
+  {
+    "prompt": "My father is a ___.",
+    "answer": "teacher",
+    "accepted": [
+      "teacher"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Професію називаємо з a/an: a teacher.\nПриклад: My father is a teacher.",
+    "id": "A1-family-013",
+    "topic": "family",
+    "level": "A1",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/family.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Мої дідусь і бабуся живуть у Києві.»",
+    "options": [
+      "My",
+      "grandparents",
+      "live",
+      "in",
+      "Kyiv."
+    ],
+    "answer": "My grandparents live in Kyiv.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Grandparents — дідусь і бабуся; з множиною my grandparents дієслово має форму live.\nПриклад: My grandparents live in Kyiv.",
+    "id": "A1-family-014",
+    "topic": "family",
+    "level": "A1",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/family.png"
+  },
+  {
+    "prompt": "My parents ___ at home.",
+    "options": [
+      "are",
+      "is",
+      "am"
+    ],
+    "answer": "are",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Parents — множина, тому вживаємо are.\nПриклад: My parents are at home.",
+    "id": "A1-family-015",
+    "topic": "family",
+    "level": "A1",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/family.png"
+  },
+  {
+    "prompt": "Translate into English: «Моя тітка має доньку.»",
+    "options": [
+      "My aunt has a daughter.",
+      "My aunt have a daughter.",
+      "My uncle has a sister."
+    ],
+    "answer": "My aunt has a daughter.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "З he/she/it у Present Simple have змінюється на has.\nПриклад: My aunt has a daughter.",
+    "id": "A1-family-016",
+    "topic": "family",
+    "level": "A1",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/family.png"
+  },
+  {
+    "prompt": "This is my ___. Her name is Anna.",
+    "answer": "cousin",
+    "accepted": [
+      "cousin"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Cousin — двоюрідний брат або сестра; слово підходить для дівчини й хлопця.\nПриклад: This is my cousin. Her name is Anna.",
+    "id": "A1-family-017",
+    "topic": "family",
+    "level": "A1",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/family.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Мого брата звати Марко.»",
+    "options": [
+      "My",
+      "brother's",
+      "name",
+      "is",
+      "Mark."
+    ],
+    "answer": "My brother's name is Mark.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Щоб показати належність, додаємо 's: my brother's name — ім'я мого брата.\nПриклад: My brother's name is Mark.",
+    "id": "A1-family-018",
+    "topic": "family",
+    "level": "A1",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/family.png"
+  },
+  {
+    "prompt": "My sister is ___ years old.",
+    "options": [
+      "twelve",
+      "twelfth",
+      "twenties"
+    ],
+    "answer": "twelve",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Після is у віці вживаємо кількісний числівник: twelve years old.\nПриклад: My sister is twelve years old.",
+    "id": "A1-family-019",
+    "topic": "family",
+    "level": "A1",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/family.png"
+  },
+  {
+    "prompt": "Translate into English: «Мій дідусь добрий.»",
+    "options": [
+      "My grandfather is kind.",
+      "My grandmother are kind.",
+      "My grandfather kind is."
+    ],
+    "answer": "My grandfather is kind.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "З одниною my grandfather потрібне is перед прикметником kind.\nПриклад: My grandfather is kind.",
+    "id": "A1-family-020",
+    "topic": "family",
+    "level": "A1",
+    "tags": [
+      "family"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/family.png"
+  },
+  {
+    "prompt": "I have ___ apple.",
+    "options": [
+      "an",
+      "a",
+      "some"
+    ],
+    "answer": "an",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Перед apple вживаємо an, бо слово починається з голосного звука.\nПриклад: I have an apple.",
+    "id": "A1-food-011",
+    "topic": "food",
+    "level": "A1",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/food.png"
+  },
+  {
+    "prompt": "Translate into English: «Я люблю чай без цукру.»",
+    "options": [
+      "I like tea without sugar.",
+      "I likes tea without sugar.",
+      "I like a tea without sugar."
+    ],
+    "answer": "I like tea without sugar.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "З I дієслово має форму like; tea як напій зазвичай незлічуваний.\nПриклад: I like tea without sugar.",
+    "id": "A1-food-012",
+    "topic": "food",
+    "level": "A1",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/food.png"
+  },
+  {
+    "prompt": "Would you like ___ water?",
+    "answer": "some",
+    "accepted": [
+      "some",
+      "any"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "У пропозиції some звучить природно; any теж можливе у відкритому запитанні.\nПриклад: Would you like some water?",
+    "id": "A1-food-013",
+    "topic": "food",
+    "level": "A1",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/food.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Ми снідаємо о восьмій.»",
+    "options": [
+      "We",
+      "have",
+      "breakfast",
+      "at",
+      "eight."
+    ],
+    "answer": "We have breakfast at eight.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Have breakfast — усталене словосполучення «снідати»; час ставимо з at.\nПриклад: We have breakfast at eight.",
+    "id": "A1-food-014",
+    "topic": "food",
+    "level": "A1",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/food.png"
+  },
+  {
+    "prompt": "She ___ coffee every morning.",
+    "options": [
+      "drinks",
+      "drink",
+      "drinking"
+    ],
+    "answer": "drinks",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "У Present Simple з she до дієслова додаємо -s: drinks.\nПриклад: She drinks coffee every morning.",
+    "id": "A1-food-015",
+    "topic": "food",
+    "level": "A1",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/food.png"
+  },
+  {
+    "prompt": "Translate into English: «У холодильнику є молоко.»",
+    "options": [
+      "There is some milk in the fridge.",
+      "There are a milk in the fridge.",
+      "It has milk in the fridge."
+    ],
+    "answer": "There is some milk in the fridge.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Milk — незлічуваний іменник; кажемо some milk і There is.\nПриклад: There is some milk in the fridge.",
+    "id": "A1-food-016",
+    "topic": "food",
+    "level": "A1",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/food.png"
+  },
+  {
+    "prompt": "I don't like ___.",
+    "answer": "onions",
+    "accepted": [
+      "onions"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Після don't вживаємо звичайну форму дієслова; onions — множина від onion.\nПриклад: I don't like onions.",
+    "id": "A1-food-017",
+    "topic": "food",
+    "level": "A1",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/food.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Можна склянку води?»",
+    "options": [
+      "Can",
+      "I",
+      "have",
+      "a",
+      "glass",
+      "of",
+      "water?"
+    ],
+    "answer": "Can I have a glass of water?",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Для прохання вживаємо Can I have…?; міру називаємо a glass of water.\nПриклад: Can I have a glass of water?",
+    "id": "A1-food-018",
+    "topic": "food",
+    "level": "A1",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/food.png"
+  },
+  {
+    "prompt": "How ___ bananas do you want?",
+    "options": [
+      "many",
+      "much",
+      "old"
+    ],
+    "answer": "many",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "How many питаємо про кількість злічуваних предметів у множині.\nПриклад: How many bananas do you want?",
+    "id": "A1-food-019",
+    "topic": "food",
+    "level": "A1",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/food.png"
+  },
+  {
+    "prompt": "Translate into English: «Вони обідають опівдні.»",
+    "options": [
+      "They have lunch at noon.",
+      "They has lunch at noon.",
+      "They eat a lunch at noon."
+    ],
+    "answer": "They have lunch at noon.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Have lunch — звичний вираз; з they вживаємо have.\nПриклад: They have lunch at noon.",
+    "id": "A1-food-020",
+    "topic": "food",
+    "level": "A1",
+    "tags": [
+      "food"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/food.png"
+  },
+  {
+    "prompt": "There is a sofa ___ the living room.",
+    "options": [
+      "in",
+      "on",
+      "under"
+    ],
+    "answer": "in",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "In the living room означає «у вітальні».\nПриклад: There is a sofa in the living room.",
+    "id": "A1-home-011",
+    "topic": "home",
+    "level": "A1",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/home.png"
+  },
+  {
+    "prompt": "Translate into English: «Моя спальня поруч із ванною.»",
+    "options": [
+      "My bedroom is next to the bathroom.",
+      "My bedroom are next to the bathroom.",
+      "My bedroom is next the bathroom."
+    ],
+    "answer": "My bedroom is next to the bathroom.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Next to означає «поруч із»; з одниною bedroom вживаємо is.\nПриклад: My bedroom is next to the bathroom.",
+    "id": "A1-home-012",
+    "topic": "home",
+    "level": "A1",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/home.png"
+  },
+  {
+    "prompt": "The keys are ___ the table.",
+    "answer": "on",
+    "accepted": [
+      "on"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "On the table означає, що ключі лежать на поверхні столу.\nПриклад: The keys are on the table.",
+    "id": "A1-home-013",
+    "topic": "home",
+    "level": "A1",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/home.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «На кухні є великий стіл.»",
+    "options": [
+      "There",
+      "is",
+      "a",
+      "big",
+      "table",
+      "in",
+      "the",
+      "kitchen."
+    ],
+    "answer": "There is a big table in the kitchen.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Для однієї речі вживаємо There is; місце ставимо наприкінці.\nПриклад: There is a big table in the kitchen.",
+    "id": "A1-home-014",
+    "topic": "home",
+    "level": "A1",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/home.png"
+  },
+  {
+    "prompt": "Are there two ___ in your bedroom?",
+    "options": [
+      "windows",
+      "window",
+      "a window"
+    ],
+    "answer": "windows",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Після two потрібен іменник у множині: windows.\nПриклад: Are there two windows in your bedroom?",
+    "id": "A1-home-015",
+    "topic": "home",
+    "level": "A1",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/home.png"
+  },
+  {
+    "prompt": "Translate into English: «Кіт під стільцем.»",
+    "options": [
+      "The cat is under the chair.",
+      "The cat are under the chair.",
+      "The cat is between the chair."
+    ],
+    "answer": "The cat is under the chair.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Under означає «під»; з одниною the cat потрібне is.\nПриклад: The cat is under the chair.",
+    "id": "A1-home-016",
+    "topic": "home",
+    "level": "A1",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/home.png"
+  },
+  {
+    "prompt": "We have a small ___. We cook there.",
+    "answer": "kitchen",
+    "accepted": [
+      "kitchen"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Kitchen — кухня; підказка We cook there описує місце для готування.\nПриклад: We have a small kitchen. We cook there.",
+    "id": "A1-home-017",
+    "topic": "home",
+    "level": "A1",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/home.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «У нашому домі три ванні кімнати.»",
+    "options": [
+      "There",
+      "are",
+      "three",
+      "bathrooms",
+      "in",
+      "our",
+      "house."
+    ],
+    "answer": "There are three bathrooms in our house.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Для кількох предметів вживаємо There are; після three іменник має множину.\nПриклад: There are three bathrooms in our house.",
+    "id": "A1-home-018",
+    "topic": "home",
+    "level": "A1",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/home.png"
+  },
+  {
+    "prompt": "The lamp is ___ the desk; its base touches the surface.",
+    "options": [
+      "on",
+      "between",
+      "behind"
+    ],
+    "answer": "on",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "On the desk означає, що лампа стоїть на поверхні столу.\nПриклад: The lamp is on the desk; its base touches the surface.",
+    "id": "A1-home-019",
+    "topic": "home",
+    "level": "A1",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/home.png"
+  },
+  {
+    "prompt": "Translate into English: «Я прибираю свою кімнату щосуботи.»",
+    "options": [
+      "I clean my room every Saturday.",
+      "I cleans my room every Saturday.",
+      "I am clean my room every Saturday."
+    ],
+    "answer": "I clean my room every Saturday.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "З I у Present Simple вживаємо clean без закінчення -s.\nПриклад: I clean my room every Saturday.",
+    "id": "A1-home-020",
+    "topic": "home",
+    "level": "A1",
+    "tags": [
+      "home"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/home.png"
+  },
+  {
+    "prompt": "I ___ up at seven on weekdays.",
+    "options": [
+      "wake",
+      "wakes",
+      "waking"
+    ],
+    "answer": "wake",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "З I у Present Simple вживаємо wake без -s.\nПриклад: I wake up at seven on weekdays.",
+    "id": "A1-routine-011",
+    "topic": "routine",
+    "level": "A1",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/routine.png"
+  },
+  {
+    "prompt": "Translate into English: «Вона снідає о пів на восьму.»",
+    "options": [
+      "She has breakfast at half past seven.",
+      "She have breakfast at half past seven.",
+      "She is breakfast at half past seven."
+    ],
+    "answer": "She has breakfast at half past seven.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "З she вживаємо has; half past seven — 7:30.\nПриклад: She has breakfast at half past seven.",
+    "id": "A1-routine-012",
+    "topic": "routine",
+    "level": "A1",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/routine.png"
+  },
+  {
+    "prompt": "I brush my ___ every morning.",
+    "answer": "teeth",
+    "accepted": [
+      "teeth"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Teeth — множина від tooth; чистимо зуби: brush my teeth.\nПриклад: I brush my teeth every morning.",
+    "id": "A1-routine-013",
+    "topic": "routine",
+    "level": "A1",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/routine.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Ми лягаємо спати о десятій.»",
+    "options": [
+      "We",
+      "go",
+      "to",
+      "bed",
+      "at",
+      "ten."
+    ],
+    "answer": "We go to bed at ten.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Go to bed — усталений вираз «лягати спати»; для часу вживаємо at.\nПриклад: We go to bed at ten.",
+    "id": "A1-routine-014",
+    "topic": "routine",
+    "level": "A1",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/routine.png"
+  },
+  {
+    "prompt": "___ he walk to school every day?",
+    "options": [
+      "Does",
+      "Do",
+      "Is"
+    ],
+    "answer": "Does",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "У запитанні Present Simple з he ставимо Does; основне дієслово лишається walk.\nПриклад: Does he walk to school every day?",
+    "id": "A1-routine-015",
+    "topic": "routine",
+    "level": "A1",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/routine.png"
+  },
+  {
+    "prompt": "Translate into English: «Він не дивиться телевізор уранці.»",
+    "options": [
+      "He doesn't watch TV in the morning.",
+      "He don't watches TV in the morning.",
+      "He isn't watch TV in the morning."
+    ],
+    "answer": "He doesn't watch TV in the morning.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "З he заперечення утворюємо doesn't + початкова форма watch.\nПриклад: He doesn't watch TV in the morning.",
+    "id": "A1-routine-016",
+    "topic": "routine",
+    "level": "A1",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/routine.png"
+  },
+  {
+    "prompt": "It's half past ___.",
+    "answer": "six",
+    "accepted": [
+      "six"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Half past six означає половину на сьому, тобто 6:30.\nПриклад: It's half past six.",
+    "id": "A1-routine-017",
+    "topic": "routine",
+    "level": "A1",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/routine.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Я завжди роблю домашнє завдання після школи.»",
+    "options": [
+      "I",
+      "always",
+      "do",
+      "my",
+      "homework",
+      "after",
+      "school."
+    ],
+    "answer": "I always do my homework after school.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "З I вживаємо do; always зазвичай стоїть перед основним дієсловом.\nПриклад: I always do my homework after school.",
+    "id": "A1-routine-018",
+    "topic": "routine",
+    "level": "A1",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/routine.png"
+  },
+  {
+    "prompt": "My dad ___ a shower in the morning.",
+    "options": [
+      "takes",
+      "take",
+      "taking"
+    ],
+    "answer": "takes",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "У виразі take a shower з he/she/it додаємо -s: takes.\nПриклад: My dad takes a shower in the morning.",
+    "id": "A1-routine-019",
+    "topic": "routine",
+    "level": "A1",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/routine.png"
+  },
+  {
+    "prompt": "Translate into English: «Вони повертаються додому о п'ятій.»",
+    "options": [
+      "They come home at five.",
+      "They comes home at five.",
+      "They go to home at five."
+    ],
+    "answer": "They come home at five.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Come home означає «повертатися додому»; перед home не ставимо to.\nПриклад: They come home at five.",
+    "id": "A1-routine-020",
+    "topic": "routine",
+    "level": "A1",
+    "tags": [
+      "routine"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/routine.png"
+  },
+  {
+    "prompt": "I ___ English on Monday.",
+    "options": [
+      "study",
+      "studies",
+      "studying"
+    ],
+    "answer": "study",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "З I у Present Simple вживаємо study без закінчення -s.\nПриклад: I study English on Monday.",
+    "id": "A1-school-011",
+    "topic": "school",
+    "level": "A1",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/school.png"
+  },
+  {
+    "prompt": "Translate into English: «Мій улюблений предмет — історія.»",
+    "options": [
+      "My favorite subject is history.",
+      "My favorite subject are history.",
+      "My favorite school is history."
+    ],
+    "answer": "My favorite subject is history.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Favorite subject означає «улюблений предмет»; subject в однині, тому is.\nПриклад: My favorite subject is history.",
+    "id": "A1-school-012",
+    "topic": "school",
+    "level": "A1",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/school.png"
+  },
+  {
+    "prompt": "Open your ___, please. We are reading.",
+    "answer": "books",
+    "accepted": [
+      "books"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Після your називаємо предмет; якщо читаємо, відкриваємо books.\nПриклад: Open your books, please. We are reading.",
+    "id": "A1-school-013",
+    "topic": "school",
+    "level": "A1",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/school.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Уранці в нас математика.»",
+    "options": [
+      "We",
+      "have",
+      "maths",
+      "in",
+      "the",
+      "morning."
+    ],
+    "answer": "We have maths in the morning.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Have maths означає «мати урок математики»; частину дня називаємо in the morning.\nПриклад: We have maths in the morning.",
+    "id": "A1-school-014",
+    "topic": "school",
+    "level": "A1",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/school.png"
+  },
+  {
+    "prompt": "There are twenty ___ in our class.",
+    "options": [
+      "students",
+      "student",
+      "a student"
+    ],
+    "answer": "students",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Після twenty потрібна форма множини students.\nПриклад: There are twenty students in our class.",
+    "id": "A1-school-015",
+    "topic": "school",
+    "level": "A1",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/school.png"
+  },
+  {
+    "prompt": "Translate into English: «Моя вчителька добре пояснює.»",
+    "options": [
+      "My teacher explains well.",
+      "My teacher explain well.",
+      "My teacher is explain well."
+    ],
+    "answer": "My teacher explains well.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "З my teacher (he/she/it) у Present Simple додаємо -s: explains.\nПриклад: My teacher explains well.",
+    "id": "A1-school-016",
+    "topic": "school",
+    "level": "A1",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/school.png"
+  },
+  {
+    "prompt": "I write with a ___.",
+    "answer": "pen",
+    "accepted": [
+      "pen"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Після a вживаємо іменник в однині: a pen.\nПриклад: I write with a pen.",
+    "id": "A1-school-017",
+    "topic": "school",
+    "level": "A1",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/school.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Моя школа неподалік від мого дому.»",
+    "options": [
+      "My",
+      "school",
+      "is",
+      "near",
+      "my",
+      "home."
+    ],
+    "answer": "My school is near my home.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "З my school в однині вживаємо is; near означає «неподалік».\nПриклад: My school is near my home.",
+    "id": "A1-school-018",
+    "topic": "school",
+    "level": "A1",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/school.png"
+  },
+  {
+    "prompt": "Can you spell your name?",
+    "options": [
+      "Yes, I can.",
+      "Yes, I do.",
+      "Yes, I am."
+    ],
+    "answer": "Yes, I can.",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "На запитання з can відповідаємо can: Yes, I can.\nПриклад: Yes, I can.",
+    "id": "A1-school-019",
+    "topic": "school",
+    "level": "A1",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/school.png"
+  },
+  {
+    "prompt": "Translate into English: «Ми граємо у дворі на перерві.»",
+    "options": [
+      "We play in the yard at break.",
+      "We plays in the yard at break.",
+      "We are play in the yard at break."
+    ],
+    "answer": "We play in the yard at break.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "З we вживаємо play без -s; at break означає «на перерві».\nПриклад: We play in the yard at break.",
+    "id": "A1-school-020",
+    "topic": "school",
+    "level": "A1",
+    "tags": [
+      "school"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/school.png"
+  },
+  {
+    "prompt": "I go to school ___ bus.",
+    "options": [
+      "by",
+      "on",
+      "at"
+    ],
+    "answer": "by",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Перед видом транспорту зазвичай ставимо by: by bus.\nПриклад: I go to school by bus.",
+    "id": "A1-travel-011",
+    "topic": "travel",
+    "level": "A1",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/travel.png"
+  },
+  {
+    "prompt": "Translate into English: «Де залізнична станція?»",
+    "options": [
+      "Where is the train station?",
+      "Where the train station is?",
+      "What is train station?"
+    ],
+    "answer": "Where is the train station?",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Where is…? — запитання про місце; у питанні is стоїть перед підметом.\nПриклад: Where is the train station?",
+    "id": "A1-travel-012",
+    "topic": "travel",
+    "level": "A1",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/travel.png"
+  },
+  {
+    "prompt": "Turn ___ at the traffic lights.",
+    "answer": "left",
+    "accepted": [
+      "left"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Turn left означає «поверніть ліворуч».\nПриклад: Turn left at the traffic lights.",
+    "id": "A1-travel-013",
+    "topic": "travel",
+    "level": "A1",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/travel.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Ми їдемо в автобусі.»",
+    "options": [
+      "We",
+      "are",
+      "on",
+      "the",
+      "bus."
+    ],
+    "answer": "We are on the bus.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Для перебування в автобусі кажемо on the bus.\nПриклад: We are on the bus.",
+    "id": "A1-travel-014",
+    "topic": "travel",
+    "level": "A1",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/travel.png"
+  },
+  {
+    "prompt": "I need a ticket ___ London.",
+    "options": [
+      "to",
+      "at",
+      "by"
+    ],
+    "answer": "to",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "To передає напрямок або пункт призначення: a ticket to London.\nПриклад: I need a ticket to London.",
+    "id": "A1-travel-015",
+    "topic": "travel",
+    "level": "A1",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/travel.png"
+  },
+  {
+    "prompt": "Translate into English: «Квиток коштує п'ять фунтів.»",
+    "options": [
+      "The ticket costs five pounds.",
+      "The ticket cost five pound.",
+      "The ticket is cost five pounds."
+    ],
+    "answer": "The ticket costs five pounds.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "З одниною the ticket у Present Simple вживаємо costs.\nПриклад: The ticket costs five pounds.",
+    "id": "A1-travel-016",
+    "topic": "travel",
+    "level": "A1",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/travel.png"
+  },
+  {
+    "prompt": "The bus stop is ___ the bank.",
+    "answer": "next to",
+    "accepted": [
+      "next to"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Next to означає «поруч із»; це прийменниковий вираз із двох слів.\nПриклад: The bus stop is next to the bank.",
+    "id": "A1-travel-017",
+    "topic": "travel",
+    "level": "A1",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/travel.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Потяг вирушає о дев'ятій.»",
+    "options": [
+      "The",
+      "train",
+      "leaves",
+      "at",
+      "nine",
+      "o'clock."
+    ],
+    "answer": "The train leaves at nine o'clock.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Для розкладу вживаємо Present Simple; точний час ставимо з at.\nПриклад: The train leaves at nine o'clock.",
+    "id": "A1-travel-018",
+    "topic": "travel",
+    "level": "A1",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/travel.png"
+  },
+  {
+    "prompt": "You can travel by ___.",
+    "options": [
+      "car",
+      "foot",
+      "a bus"
+    ],
+    "answer": "car",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Кажемо by car, але on foot; після by не ставимо артикль.\nПриклад: You can travel by car.",
+    "id": "A1-travel-019",
+    "topic": "travel",
+    "level": "A1",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/travel.png"
+  },
+  {
+    "prompt": "Translate into English: «Де найближча аптека?»",
+    "options": [
+      "Where is the nearest pharmacy?",
+      "Where the nearest pharmacy?",
+      "What is nearest pharmacy?"
+    ],
+    "answer": "Where is the nearest pharmacy?",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Nearest означає «найближчий»; Where is? питає про місце.\nПриклад: Where is the nearest pharmacy?",
+    "id": "A1-travel-020",
+    "topic": "travel",
+    "level": "A1",
+    "tags": [
+      "travel"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/travel.png"
+  },
+  {
+    "prompt": "Take an umbrella. It's ___.",
+    "options": [
+      "raining",
+      "rain",
+      "sunny"
+    ],
+    "answer": "raining",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "It's raining означає «йде дощ»; після is вживаємо дієслово з -ing.\nПриклад: Take an umbrella. It's raining.",
+    "id": "A1-weather-011",
+    "topic": "weather",
+    "level": "A1",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/weather.png"
+  },
+  {
+    "prompt": "Translate into English: «Яка сьогодні погода?»",
+    "options": [
+      "What's the weather like today?",
+      "How is weather today?",
+      "What weather today is?"
+    ],
+    "answer": "What's the weather like today?",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "What's the weather like? — звичне запитання про погоду.\nПриклад: What's the weather like today?",
+    "id": "A1-weather-012",
+    "topic": "weather",
+    "level": "A1",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/weather.png"
+  },
+  {
+    "prompt": "It's ___ today.",
+    "answer": "cold",
+    "accepted": [
+      "cold"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Після It is можна поставити прикметник: It is cold.\nПриклад: It's cold today.",
+    "id": "A1-weather-013",
+    "topic": "weather",
+    "level": "A1",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/weather.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Улітку сонячно.»",
+    "options": [
+      "It",
+      "is",
+      "sunny",
+      "in",
+      "summer."
+    ],
+    "answer": "It is sunny in summer.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Для погоди вживаємо it is + прикметник; пору року називаємо з in.\nПриклад: It is sunny in summer.",
+    "id": "A1-weather-014",
+    "topic": "weather",
+    "level": "A1",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/weather.png"
+  },
+  {
+    "prompt": "Wear a coat. It's ___.",
+    "options": [
+      "cold",
+      "hot",
+      "dry"
+    ],
+    "answer": "cold",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Порада одягнути пальто підказує, що надворі cold.\nПриклад: Wear a coat. It's cold.",
+    "id": "A1-weather-015",
+    "topic": "weather",
+    "level": "A1",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/weather.png"
+  },
+  {
+    "prompt": "Translate into English: «Улітку часто спекотно.»",
+    "options": [
+      "It is often hot in summer.",
+      "It often hot in summer.",
+      "There are often hot in summer."
+    ],
+    "answer": "It is often hot in summer.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Для погоди потрібен підмет it і дієслово is; often стоїть перед прикметником.\nПриклад: It is often hot in summer.",
+    "id": "A1-weather-016",
+    "topic": "weather",
+    "level": "A1",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/weather.png"
+  },
+  {
+    "prompt": "There is a lot of ___ today.",
+    "answer": "wind",
+    "accepted": [
+      "wind"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "A lot of wind означає «багато вітру»; wind — незлічуваний іменник.\nПриклад: There is a lot of wind today.",
+    "id": "A1-weather-017",
+    "topic": "weather",
+    "level": "A1",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/weather.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Зараз іде сніг.»",
+    "options": [
+      "It",
+      "is",
+      "snowing",
+      "now."
+    ],
+    "answer": "It is snowing now.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Дію, що відбувається зараз, описуємо Present Continuous: is + snowing.\nПриклад: It is snowing now.",
+    "id": "A1-weather-018",
+    "topic": "weather",
+    "level": "A1",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/weather.png"
+  },
+  {
+    "prompt": "Which season comes after spring?",
+    "options": [
+      "summer",
+      "winter",
+      "autumn"
+    ],
+    "answer": "summer",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Пори року йдуть так: spring, summer, autumn, winter.\nПриклад: Which season comes after spring?",
+    "id": "A1-weather-019",
+    "topic": "weather",
+    "level": "A1",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/weather.png"
+  },
+  {
+    "prompt": "Translate into English: «Візьми парасольку — зараз дощить.»",
+    "options": [
+      "Take an umbrella. It's raining now.",
+      "Take umbrella. It rain now.",
+      "Take a raincoat. It is sunny now."
+    ],
+    "answer": "Take an umbrella. It's raining now.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Наказ починаємо з дієслова Take; поточну дію передаємо It's raining.\nПриклад: Take an umbrella. It's raining now.",
+    "id": "A1-weather-020",
+    "topic": "weather",
+    "level": "A1",
+    "tags": [
+      "weather"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/weather.png"
+  },
+  {
+    "prompt": "How ___ is this T-shirt?",
+    "options": [
+      "much",
+      "many",
+      "old"
+    ],
+    "answer": "much",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "How much питає про ціну.\nПриклад: How much is this T-shirt?",
+    "id": "A1-shopping-011",
+    "topic": "shopping",
+    "level": "A1",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/shopping.png"
+  },
+  {
+    "prompt": "Translate into English: «Скільки коштує ця сумка?»",
+    "options": [
+      "How much is this bag?",
+      "How many is this bag?",
+      "How much this bag costs?"
+    ],
+    "answer": "How much is this bag?",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Для запитання про ціну однієї речі: How much is…?\nПриклад: How much is this bag?",
+    "id": "A1-shopping-012",
+    "topic": "shopping",
+    "level": "A1",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/shopping.png"
+  },
+  {
+    "prompt": "I'd like a ___ of bread.",
+    "answer": "loaf",
+    "accepted": [
+      "loaf"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Хліб часто купують буханцем: a loaf of bread.\nПриклад: I'd like a loaf of bread.",
+    "id": "A1-shopping-013",
+    "topic": "shopping",
+    "level": "A1",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/shopping.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Ці черевики замалі.»",
+    "options": [
+      "These",
+      "shoes",
+      "are",
+      "too",
+      "small."
+    ],
+    "answer": "These shoes are too small.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "З множиною these shoes вживаємо are; too small означає «надто малі».\nПриклад: These shoes are too small.",
+    "id": "A1-shopping-014",
+    "topic": "shopping",
+    "level": "A1",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/shopping.png"
+  },
+  {
+    "prompt": "What size do you need?",
+    "options": [
+      "Medium, please.",
+      "Blue, please.",
+      "At the shop, please."
+    ],
+    "answer": "Medium, please.",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "На запитання про розмір підходить Medium; blue називає колір.\nПриклад: Medium, please.",
+    "id": "A1-shopping-015",
+    "topic": "shopping",
+    "level": "A1",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/shopping.png"
+  },
+  {
+    "prompt": "Translate into English: «Можна приміряти цю куртку?»",
+    "options": [
+      "Can I try on this jacket?",
+      "Can I wear this jacket on?",
+      "Do I try this jacket?"
+    ],
+    "answer": "Can I try on this jacket?",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Try on означає «приміряти»; у питанні прохання починаємо з Can I…?\nПриклад: Can I try on this jacket?",
+    "id": "A1-shopping-016",
+    "topic": "shopping",
+    "level": "A1",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/shopping.png"
+  },
+  {
+    "prompt": "The blue dress is ___ than the red one.",
+    "answer": "cheaper",
+    "accepted": [
+      "cheaper"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "У порівнянні короткого прикметника cheap додаємо -er: cheaper than.\nПриклад: The blue dress is cheaper than the red one.",
+    "id": "A1-shopping-017",
+    "topic": "shopping",
+    "level": "A1",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/shopping.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Я шукаю нову сумку.»",
+    "options": [
+      "I",
+      "am",
+      "looking",
+      "for",
+      "a",
+      "new",
+      "bag."
+    ],
+    "answer": "I am looking for a new bag.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Look for означає «шукати»; теперішню дію передає am looking.\nПриклад: I am looking for a new bag.",
+    "id": "A1-shopping-018",
+    "topic": "shopping",
+    "level": "A1",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/shopping.png"
+  },
+  {
+    "prompt": "The apples are £2 ___ kilo.",
+    "options": [
+      "a",
+      "an",
+      "at"
+    ],
+    "answer": "a",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "У ціні за кілограм кажемо £2 a kilo.\nПриклад: The apples are £2 a kilo.",
+    "id": "A1-shopping-019",
+    "topic": "shopping",
+    "level": "A1",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/shopping.png"
+  },
+  {
+    "prompt": "Translate into English: «У вас є це в чорному кольорі?»",
+    "options": [
+      "Do you have this in black?",
+      "Are you have this in black?",
+      "Do you have this on black?"
+    ],
+    "answer": "Do you have this in black?",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "З you у Present Simple питаємо Do you have…?; колір вводимо з in.\nПриклад: Do you have this in black?",
+    "id": "A1-shopping-020",
+    "topic": "shopping",
+    "level": "A1",
+    "tags": [
+      "shopping"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/shopping.png"
+  },
+  {
+    "prompt": "I ___ football on Saturdays.",
+    "options": [
+      "play",
+      "do",
+      "go"
+    ],
+    "answer": "play",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "Зі спортивною грою football вживаємо play.\nПриклад: I play football on Saturdays.",
+    "id": "A1-free_time-011",
+    "topic": "free_time",
+    "level": "A1",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/free_time.png"
+  },
+  {
+    "prompt": "Translate into English: «Вона грає на піаніно.»",
+    "options": [
+      "She plays the piano.",
+      "She play piano.",
+      "She is play the piano."
+    ],
+    "answer": "She plays the piano.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "З she в Present Simple додаємо -s: plays; з музичним інструментом вживаємо the.\nПриклад: She plays the piano.",
+    "id": "A1-free_time-012",
+    "topic": "free_time",
+    "level": "A1",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/free_time.png"
+  },
+  {
+    "prompt": "He likes ___ books.",
+    "answer": "reading",
+    "accepted": [
+      "reading"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Після like можна вжити дієслово з -ing: likes reading.\nПриклад: He likes reading books.",
+    "id": "A1-free_time-013",
+    "topic": "free_time",
+    "level": "A1",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/free_time.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Після школи ми ходимо плавати.»",
+    "options": [
+      "We",
+      "go",
+      "swimming",
+      "after",
+      "school."
+    ],
+    "answer": "We go swimming after school.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Для заняття плаванням кажемо go swimming; after school — після школи.\nПриклад: We go swimming after school.",
+    "id": "A1-free_time-014",
+    "topic": "free_time",
+    "level": "A1",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/free_time.png"
+  },
+  {
+    "prompt": "She ___ chess with her dad.",
+    "options": [
+      "plays",
+      "play",
+      "does"
+    ],
+    "answer": "plays",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "З шахами, як із грою, вживаємо play; з she додаємо -s.\nПриклад: She plays chess with her dad.",
+    "id": "A1-free_time-015",
+    "topic": "free_time",
+    "level": "A1",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/free_time.png"
+  },
+  {
+    "prompt": "Translate into English: «Мої друзі люблять танцювати.»",
+    "options": [
+      "My friends like dancing.",
+      "My friends likes dancing.",
+      "My friends are like dancing."
+    ],
+    "answer": "My friends like dancing.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "Friends — множина, тому вживаємо like; після like підходить dancing.\nПриклад: My friends like dancing.",
+    "id": "A1-free_time-016",
+    "topic": "free_time",
+    "level": "A1",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/free_time.png"
+  },
+  {
+    "prompt": "I can ___ a bike.",
+    "answer": "ride",
+    "accepted": [
+      "ride"
+    ],
+    "prompt_uk": "Впиши пропущене слово або слова.",
+    "explanation_uk": "Після can вживаємо початкову форму дієслова: can ride.\nПриклад: I can ride a bike.",
+    "id": "A1-free_time-017",
+    "topic": "free_time",
+    "level": "A1",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "fill_blank",
+    "visual": "assets/a1/free_time.png"
+  },
+  {
+    "prompt": "Склади англійське речення: «Давай подивимося фільм сьогодні ввечері.»",
+    "options": [
+      "Let's",
+      "watch",
+      "a",
+      "film",
+      "tonight."
+    ],
+    "answer": "Let's watch a film tonight.",
+    "prompt_uk": "Розташуй плитки слів у правильному порядку.",
+    "explanation_uk": "Let's + дієслово без to пропонує зробити щось разом.\nПриклад: Let's watch a film tonight.",
+    "id": "A1-free_time-018",
+    "topic": "free_time",
+    "level": "A1",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "build_sentence",
+    "visual": "assets/a1/free_time.png"
+  },
+  {
+    "prompt": "What do you do in your free time?",
+    "options": [
+      "I read comics.",
+      "I am twelve.",
+      "At five o'clock."
+    ],
+    "answer": "I read comics.",
+    "prompt_uk": "Обери правильний варіант.",
+    "explanation_uk": "What do you do? питає про заняття; I read comics — відповідь про дозвілля.\nПриклад: I read comics.",
+    "id": "A1-free_time-019",
+    "topic": "free_time",
+    "level": "A1",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "multiple_choice",
+    "visual": "assets/a1/free_time.png"
+  },
+  {
+    "prompt": "Translate into English: «Він збирає моделі літаків.»",
+    "options": [
+      "He collects model planes.",
+      "He collect model plane.",
+      "He is collects model planes."
+    ],
+    "answer": "He collects model planes.",
+    "prompt_uk": "Обери точний переклад.",
+    "explanation_uk": "З he в Present Simple до collect додаємо -s: collects.\nПриклад: He collects model planes.",
+    "id": "A1-free_time-020",
+    "topic": "free_time",
+    "level": "A1",
+    "tags": [
+      "free_time"
+    ],
+    "active": true,
+    "type": "translate_choice",
+    "visual": "assets/a1/free_time.png"
+  }
+]

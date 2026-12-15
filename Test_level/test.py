@@ -1,12 +1,10 @@
-import html
 import sqlite3
-from datetime import datetime
+from datetime import datetime, timezone
 from aiogram import Router, F
-from aiogram.types import CallbackQuery
+from aiogram.types import CallbackQuery, InlineKeyboardButton
 from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from handlers.registation import Regist
-from keyboards.inline import level_keyb
 
 from Test_level.inline_test import (
     A1_1, A1_2, A1_3,
@@ -74,7 +72,8 @@ QUESTIONS = {
 
 
 def get_db_connection():
-    conn = sqlite3.connect("test_results.db")
+    from database import DB_PATH
+    conn = sqlite3.connect(DB_PATH)
     conn.row_factory = sqlite3.Row
     return conn
 
@@ -99,7 +98,7 @@ def save_result(user_id, username, level, score):
     conn = get_db_connection()
     conn.execute(
         "INSERT INTO test_results (user_id, username, level, score, passed_at) VALUES (?, ?, ?, ?, ?)",
-        (user_id, username, level, score, datetime.now().isoformat())
+        (user_id, username, level, score, datetime.now(timezone.utc).isoformat())
     )
     conn.commit()
     conn.close()
@@ -116,16 +115,19 @@ async def show_question(callback: CallbackQuery, state: FSMContext, level: str, 
         current_level=level,
         question_idx=question_idx,
     )
+    keyboard=markup_func()
+    keyboard.inline_keyboard.append([InlineKeyboardButton(text="🏠 У меню",callback_data="menu:home")])
     await callback.message.edit_text(
         text,
         parse_mode="HTML",
-        reply_markup=markup_func(),
+        reply_markup=keyboard,
     )
 
 
 @level_router.callback_query(F.data == "dotest")
 async def start_test(callback: CallbackQuery, state: FSMContext):
     """Запуск тесту: скидання стану та перше питання A1."""
+    prior_state = await state.get_state()
     await state.set_state(TestStates.in_progress)
     await state.update_data(
         current_level="A1",
@@ -135,6 +137,8 @@ async def start_test(callback: CallbackQuery, state: FSMContext):
         additional_used=False,
         last_confirmed_level=None,
         completed_levels=[],
+        registration_assessment=prior_state == Regist.waiting_methot_level.state and not (await state.get_data()).get("level_update_mode",False),
+        level_update_mode=(await state.get_data()).get("level_update_mode",False),
     )
     await show_question(callback, state, "A1", 0)
     await callback.answer()
@@ -226,6 +230,7 @@ async def finish_test(callback: CallbackQuery, state: FSMContext):
     last_confirmed_level = data.get("last_confirmed_level")
     total_bals = data.get("total_bals", 0)
 
+    registration_flow = data.get("registration_assessment", False)
     await state.set_state(TestStates.finished)
 
     if last_confirmed_level:
@@ -257,10 +262,15 @@ async def finish_test(callback: CallbackQuery, state: FSMContext):
 
     await callback.message.edit_text(result_text, parse_mode="HTML")
     await callback.answer()
-    await state.set_state(Regist.waiting_level)
-
-    await callback.message.answer(
-        "📚 Обери свій рівень англійська:",
-        reply_markup=level_keyb(),
-    )
-
+    if data.get("level_update_mode"):
+        level=last_confirmed_level or "A1"
+        from database import connect
+        with connect() as db: db.execute("UPDATE users SET level=? WHERE user_id=?",(level,callback.from_user.id))
+        await state.clear()
+        await callback.message.answer(f"📚 Рівень оновлено: {level}",reply_markup=__import__("routers.menu",fromlist=["menu_kb"]).menu_kb())
+    elif registration_flow:
+        level = last_confirmed_level or "A1"
+        await state.update_data(level=level)
+        await state.set_state(Regist.waitng_daily_goal)
+        from keyboards.inline import daily_goal_keyb
+        await callback.message.answer("🎯 Обери свою щоденну ціль:", reply_markup=daily_goal_keyb())

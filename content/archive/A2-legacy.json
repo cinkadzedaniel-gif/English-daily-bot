@@ -1,0 +1,1942 @@
+[
+  {
+    "id": "A2-greetings-01-mc",
+    "type": "multiple_choice",
+    "topic": "greetings",
+    "level": "A2",
+    "prompt": "I ___ my friend yesterday.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "called",
+      "call",
+      "calling"
+    ],
+    "answer": "called",
+    "explanation_uk": "Past Simple: дія завершилася в минулому. Для правильного дієслова додаємо -ed: call → called. Yesterday часто вказує на цей час.\nПриклад: I called my friend yesterday.",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-greetings-01-tr",
+    "type": "translate_choice",
+    "topic": "greetings",
+    "level": "A2",
+    "prompt": "Переклади англійською: «Я зателефонував своєму другові вчора.»",
+    "prompt_uk": "",
+    "options": [
+      "I called my friend yesterday.",
+      "He called my friend yesterday.",
+      "I called my friend yesterday. every day"
+    ],
+    "answer": "I called my friend yesterday.",
+    "explanation_uk": "Past Simple: дія завершилася в минулому. Для правильного дієслова додаємо -ed: call → called. Yesterday часто вказує на цей час.\nПриклад: I called my friend yesterday.",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-greetings-01-fb",
+    "type": "fill_blank",
+    "topic": "greetings",
+    "level": "A2",
+    "prompt": "I ___ my friend yesterday.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "called",
+    "accepted": [
+      "Called"
+    ],
+    "explanation_uk": "Past Simple: дія завершилася в минулому. Для правильного дієслова додаємо -ed: call → called. Yesterday часто вказує на цей час.\nПриклад: I called my friend yesterday.",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-greetings-01-build",
+    "type": "build_sentence",
+    "topic": "greetings",
+    "level": "A2",
+    "prompt": "Склади речення: I called my friend yesterday.",
+    "prompt_uk": "",
+    "options": [
+      "I",
+      "called",
+      "my",
+      "friend",
+      "yesterday."
+    ],
+    "answer": "I called my friend yesterday.",
+    "explanation_uk": "Past Simple: дія завершилася в минулому. Для правильного дієслова додаємо -ed: call → called. Yesterday часто вказує на цей час.\nПриклад: I called my friend yesterday.",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-family-02-mc",
+    "type": "multiple_choice",
+    "topic": "family",
+    "level": "A2",
+    "prompt": "My brother is ___ than me.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "taller",
+      "tall",
+      "tallest"
+    ],
+    "answer": "taller",
+    "explanation_uk": "Порівнюючи двох людей коротким прикметником, додаємо -er і than: tall → taller than.\nПриклад: My brother is taller than me.",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-family-02-tr",
+    "type": "translate_choice",
+    "topic": "family",
+    "level": "A2",
+    "prompt": "Переклади англійською: «Мій брат вищий за мене.»",
+    "prompt_uk": "",
+    "options": [
+      "My brother is taller than me.",
+      "My brother are taller than me.",
+      "My brother is taller than me. every day"
+    ],
+    "answer": "My brother is taller than me.",
+    "explanation_uk": "Порівнюючи двох людей коротким прикметником, додаємо -er і than: tall → taller than.\nПриклад: My brother is taller than me.",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-family-02-fb",
+    "type": "fill_blank",
+    "topic": "family",
+    "level": "A2",
+    "prompt": "My brother is ___ than me.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "taller",
+    "accepted": [
+      "Taller"
+    ],
+    "explanation_uk": "Порівнюючи двох людей коротким прикметником, додаємо -er і than: tall → taller than.\nПриклад: My brother is taller than me.",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-family-02-build",
+    "type": "build_sentence",
+    "topic": "family",
+    "level": "A2",
+    "prompt": "Склади речення: My brother is taller than me.",
+    "prompt_uk": "",
+    "options": [
+      "My",
+      "brother",
+      "is",
+      "taller",
+      "than",
+      "me."
+    ],
+    "answer": "My brother is taller than me.",
+    "explanation_uk": "Порівнюючи двох людей коротким прикметником, додаємо -er і than: tall → taller than.\nПриклад: My brother is taller than me.",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-food-03-mc",
+    "type": "multiple_choice",
+    "topic": "food",
+    "level": "A2",
+    "prompt": "There isn’t ___ milk left.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "any",
+      "some",
+      "many"
+    ],
+    "answer": "any",
+    "explanation_uk": "Any зазвичай вживаємо в запереченнях і запитаннях. Milk — незлічуваний іменник.\nПриклад: There isn’t any milk left.",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-food-03-tr",
+    "type": "translate_choice",
+    "topic": "food",
+    "level": "A2",
+    "prompt": "Переклади англійською: «Молока більше немає.»",
+    "prompt_uk": "",
+    "options": [
+      "There isn’t any milk left.",
+      "There isn’t any milk left. yesterday",
+      "There isn’t any milk left. every day"
+    ],
+    "answer": "There isn’t any milk left.",
+    "explanation_uk": "Any зазвичай вживаємо в запереченнях і запитаннях. Milk — незлічуваний іменник.\nПриклад: There isn’t any milk left.",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-food-03-fb",
+    "type": "fill_blank",
+    "topic": "food",
+    "level": "A2",
+    "prompt": "There isn’t ___ milk left.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "any",
+    "accepted": [
+      "Any"
+    ],
+    "explanation_uk": "Any зазвичай вживаємо в запереченнях і запитаннях. Milk — незлічуваний іменник.\nПриклад: There isn’t any milk left.",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-food-03-build",
+    "type": "build_sentence",
+    "topic": "food",
+    "level": "A2",
+    "prompt": "Склади речення: There isn’t any milk left.",
+    "prompt_uk": "",
+    "options": [
+      "There",
+      "isn’t",
+      "any",
+      "milk",
+      "left."
+    ],
+    "answer": "There isn’t any milk left.",
+    "explanation_uk": "Any зазвичай вживаємо в запереченнях і запитаннях. Milk — незлічуваний іменник.\nПриклад: There isn’t any milk left.",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-home-04-mc",
+    "type": "multiple_choice",
+    "topic": "home",
+    "level": "A2",
+    "prompt": "We have lived here ___ 2020.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "since",
+      "for",
+      "at"
+    ],
+    "answer": "since",
+    "explanation_uk": "Present Perfect: have / has + третя форма дієслова. Since називає момент початку: since 2020.\nПриклад: We have lived here since 2020.",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-home-04-tr",
+    "type": "translate_choice",
+    "topic": "home",
+    "level": "A2",
+    "prompt": "Переклади англійською: «Ми живемо тут із 2020 року.»",
+    "prompt_uk": "",
+    "options": [
+      "We have lived here since 2020.",
+      "They have lived here since 2020.",
+      "We have lived here since 2020. every day"
+    ],
+    "answer": "We have lived here since 2020.",
+    "explanation_uk": "Present Perfect: have / has + третя форма дієслова. Since називає момент початку: since 2020.\nПриклад: We have lived here since 2020.",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-home-04-fb",
+    "type": "fill_blank",
+    "topic": "home",
+    "level": "A2",
+    "prompt": "We have lived here ___ 2020.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "since",
+    "accepted": [
+      "Since"
+    ],
+    "explanation_uk": "Present Perfect: have / has + третя форма дієслова. Since називає момент початку: since 2020.\nПриклад: We have lived here since 2020.",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-home-04-build",
+    "type": "build_sentence",
+    "topic": "home",
+    "level": "A2",
+    "prompt": "Склади речення: We have lived here since 2020.",
+    "prompt_uk": "",
+    "options": [
+      "We",
+      "have",
+      "lived",
+      "here",
+      "since",
+      "2020."
+    ],
+    "answer": "We have lived here since 2020.",
+    "explanation_uk": "Present Perfect: have / has + третя форма дієслова. Since називає момент початку: since 2020.\nПриклад: We have lived here since 2020.",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-routine-05-mc",
+    "type": "multiple_choice",
+    "topic": "routine",
+    "level": "A2",
+    "prompt": "She ___ dinner when I arrived.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "was cooking",
+      "cooks",
+      "cook"
+    ],
+    "answer": "was cooking",
+    "explanation_uk": "Past Continuous: was / were + дієслово з -ing. Він описує дію, що тривала в певний момент минулого.\nПриклад: She was cooking dinner when I arrived.",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-routine-05-tr",
+    "type": "translate_choice",
+    "topic": "routine",
+    "level": "A2",
+    "prompt": "Переклади англійською: «Вона готувала вечерю, коли я прийшов.»",
+    "prompt_uk": "",
+    "options": [
+      "She was cooking dinner when I arrived.",
+      "She was cooking dinner when I arrived. yesterday",
+      "She was cooking dinner when I arrived. every day"
+    ],
+    "answer": "She was cooking dinner when I arrived.",
+    "explanation_uk": "Past Continuous: was / were + дієслово з -ing. Він описує дію, що тривала в певний момент минулого.\nПриклад: She was cooking dinner when I arrived.",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-routine-05-fb",
+    "type": "fill_blank",
+    "topic": "routine",
+    "level": "A2",
+    "prompt": "She ___ dinner when I arrived.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "was cooking",
+    "accepted": [
+      "Was cooking"
+    ],
+    "explanation_uk": "Past Continuous: was / were + дієслово з -ing. Він описує дію, що тривала в певний момент минулого.\nПриклад: She was cooking dinner when I arrived.",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-routine-05-build",
+    "type": "build_sentence",
+    "topic": "routine",
+    "level": "A2",
+    "prompt": "Склади речення: She was cooking dinner when I arrived.",
+    "prompt_uk": "",
+    "options": [
+      "She",
+      "was",
+      "cooking",
+      "dinner",
+      "when",
+      "I",
+      "arrived."
+    ],
+    "answer": "She was cooking dinner when I arrived.",
+    "explanation_uk": "Past Continuous: was / were + дієслово з -ing. Він описує дію, що тривала в певний момент минулого.\nПриклад: She was cooking dinner when I arrived.",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-school-06-mc",
+    "type": "multiple_choice",
+    "topic": "school",
+    "level": "A2",
+    "prompt": "You ___ wear a uniform at this school.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "have to",
+      "has to",
+      "had"
+    ],
+    "answer": "have to",
+    "explanation_uk": "Have to означає обов'язок. З you вживаємо have to + дієслово.\nПриклад: You have to wear a uniform at this school.",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-school-06-tr",
+    "type": "translate_choice",
+    "topic": "school",
+    "level": "A2",
+    "prompt": "Переклади англійською: «Ти маєш носити форму в цій школі.»",
+    "prompt_uk": "",
+    "options": [
+      "You have to wear a uniform at this school.",
+      "You have to wear a uniform at this school. yesterday",
+      "You have to wear a uniform at this school. every day"
+    ],
+    "answer": "You have to wear a uniform at this school.",
+    "explanation_uk": "Have to означає обов'язок. З you вживаємо have to + дієслово.\nПриклад: You have to wear a uniform at this school.",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-school-06-fb",
+    "type": "fill_blank",
+    "topic": "school",
+    "level": "A2",
+    "prompt": "You ___ wear a uniform at this school.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "have to",
+    "accepted": [
+      "Have to"
+    ],
+    "explanation_uk": "Have to означає обов'язок. З you вживаємо have to + дієслово.\nПриклад: You have to wear a uniform at this school.",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-school-06-build",
+    "type": "build_sentence",
+    "topic": "school",
+    "level": "A2",
+    "prompt": "Склади речення: You have to wear a uniform at this school.",
+    "prompt_uk": "",
+    "options": [
+      "You",
+      "have",
+      "to",
+      "wear",
+      "a",
+      "uniform",
+      "at",
+      "this",
+      "school."
+    ],
+    "answer": "You have to wear a uniform at this school.",
+    "explanation_uk": "Have to означає обов'язок. З you вживаємо have to + дієслово.\nПриклад: You have to wear a uniform at this school.",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-travel-07-mc",
+    "type": "multiple_choice",
+    "topic": "travel",
+    "level": "A2",
+    "prompt": "The train ___ before we reached the station.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "had left",
+      "leaves",
+      "has leave"
+    ],
+    "answer": "had left",
+    "explanation_uk": "Past Perfect: had + третя форма. Він показує, що одна минула дія сталася раніше за іншу.\nПриклад: The train had left before we reached the station.",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-travel-07-tr",
+    "type": "translate_choice",
+    "topic": "travel",
+    "level": "A2",
+    "prompt": "Переклади англійською: «Поїзд поїхав до того, як ми дісталися станції.»",
+    "prompt_uk": "",
+    "options": [
+      "The train had left before we reached the station.",
+      "The train had left before we reached the station. yesterday",
+      "The train had left before we reached the station. every day"
+    ],
+    "answer": "The train had left before we reached the station.",
+    "explanation_uk": "Past Perfect: had + третя форма. Він показує, що одна минула дія сталася раніше за іншу.\nПриклад: The train had left before we reached the station.",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-travel-07-fb",
+    "type": "fill_blank",
+    "topic": "travel",
+    "level": "A2",
+    "prompt": "The train ___ before we reached the station.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "had left",
+    "accepted": [
+      "Had left"
+    ],
+    "explanation_uk": "Past Perfect: had + третя форма. Він показує, що одна минула дія сталася раніше за іншу.\nПриклад: The train had left before we reached the station.",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-travel-07-build",
+    "type": "build_sentence",
+    "topic": "travel",
+    "level": "A2",
+    "prompt": "Склади речення: The train had left before we reached the station.",
+    "prompt_uk": "",
+    "options": [
+      "The",
+      "train",
+      "had",
+      "left",
+      "before",
+      "we",
+      "reached",
+      "the",
+      "station."
+    ],
+    "answer": "The train had left before we reached the station.",
+    "explanation_uk": "Past Perfect: had + третя форма. Він показує, що одна минула дія сталася раніше за іншу.\nПриклад: The train had left before we reached the station.",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-weather-08-mc",
+    "type": "multiple_choice",
+    "topic": "weather",
+    "level": "A2",
+    "prompt": "If it rains, we ___ at home.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "will stay",
+      "stayed",
+      "stay yesterday"
+    ],
+    "answer": "will stay",
+    "explanation_uk": "First Conditional: після if вживаємо Present Simple, а в головній частині — will + дієслово.\nПриклад: If it rains, we will stay at home.",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-weather-08-tr",
+    "type": "translate_choice",
+    "topic": "weather",
+    "level": "A2",
+    "prompt": "Переклади англійською: «Якщо піде дощ, ми залишимося вдома.»",
+    "prompt_uk": "",
+    "options": [
+      "If it rains, we will stay at home.",
+      "If it rains, we will stay at home. yesterday",
+      "If it rains, we will stay at home. every day"
+    ],
+    "answer": "If it rains, we will stay at home.",
+    "explanation_uk": "First Conditional: після if вживаємо Present Simple, а в головній частині — will + дієслово.\nПриклад: If it rains, we will stay at home.",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-weather-08-fb",
+    "type": "fill_blank",
+    "topic": "weather",
+    "level": "A2",
+    "prompt": "If it rains, we ___ at home.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "will stay",
+    "accepted": [
+      "Will stay"
+    ],
+    "explanation_uk": "First Conditional: після if вживаємо Present Simple, а в головній частині — will + дієслово.\nПриклад: If it rains, we will stay at home.",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-weather-08-build",
+    "type": "build_sentence",
+    "topic": "weather",
+    "level": "A2",
+    "prompt": "Склади речення: If it rains, we will stay at home.",
+    "prompt_uk": "",
+    "options": [
+      "If",
+      "it",
+      "rains,",
+      "we",
+      "will",
+      "stay",
+      "at",
+      "home."
+    ],
+    "answer": "If it rains, we will stay at home.",
+    "explanation_uk": "First Conditional: після if вживаємо Present Simple, а в головній частині — will + дієслово.\nПриклад: If it rains, we will stay at home.",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-shopping-09-mc",
+    "type": "multiple_choice",
+    "topic": "shopping",
+    "level": "A2",
+    "prompt": "This is the ___ price in the shop.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "lowest",
+      "lower",
+      "low"
+    ],
+    "answer": "lowest",
+    "explanation_uk": "Найвищий ступінь короткого прикметника: the + прикметник-est. Low → the lowest.\nПриклад: This is the lowest price in the shop.",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-shopping-09-tr",
+    "type": "translate_choice",
+    "topic": "shopping",
+    "level": "A2",
+    "prompt": "Переклади англійською: «Це найнижча ціна в крамниці.»",
+    "prompt_uk": "",
+    "options": [
+      "This is the lowest price in the shop.",
+      "This are the lowest price in the shop.",
+      "This is the lowest price in the shop. every day"
+    ],
+    "answer": "This is the lowest price in the shop.",
+    "explanation_uk": "Найвищий ступінь короткого прикметника: the + прикметник-est. Low → the lowest.\nПриклад: This is the lowest price in the shop.",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-shopping-09-fb",
+    "type": "fill_blank",
+    "topic": "shopping",
+    "level": "A2",
+    "prompt": "This is the ___ price in the shop.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "lowest",
+    "accepted": [
+      "Lowest"
+    ],
+    "explanation_uk": "Найвищий ступінь короткого прикметника: the + прикметник-est. Low → the lowest.\nПриклад: This is the lowest price in the shop.",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-shopping-09-build",
+    "type": "build_sentence",
+    "topic": "shopping",
+    "level": "A2",
+    "prompt": "Склади речення: This is the lowest price in the shop.",
+    "prompt_uk": "",
+    "options": [
+      "This",
+      "is",
+      "the",
+      "lowest",
+      "price",
+      "in",
+      "the",
+      "shop."
+    ],
+    "answer": "This is the lowest price in the shop.",
+    "explanation_uk": "Найвищий ступінь короткого прикметника: the + прикметник-est. Low → the lowest.\nПриклад: This is the lowest price in the shop.",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-free_time-10-mc",
+    "type": "multiple_choice",
+    "topic": "free_time",
+    "level": "A2",
+    "prompt": "I’m interested ___ learning French.",
+    "prompt_uk": "Обери правильну відповідь.",
+    "options": [
+      "in",
+      "on",
+      "at"
+    ],
+    "answer": "in",
+    "explanation_uk": "Після interested in вживаємо іменник або дієслово з -ing: interested in learning.\nПриклад: I’m interested in learning French.",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-free_time-10-tr",
+    "type": "translate_choice",
+    "topic": "free_time",
+    "level": "A2",
+    "prompt": "Переклади англійською: «Мені цікаво вивчати французьку.»",
+    "prompt_uk": "",
+    "options": [
+      "I’m interested in learning French.",
+      "I’m interested in learning French. yesterday",
+      "I’m interested in learning French. every day"
+    ],
+    "answer": "I’m interested in learning French.",
+    "explanation_uk": "Після interested in вживаємо іменник або дієслово з -ing: interested in learning.\nПриклад: I’m interested in learning French.",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-free_time-10-fb",
+    "type": "fill_blank",
+    "topic": "free_time",
+    "level": "A2",
+    "prompt": "I’m interested ___ learning French.",
+    "prompt_uk": "Впиши пропущене слово англійською.",
+    "answer": "in",
+    "accepted": [
+      "In"
+    ],
+    "explanation_uk": "Після interested in вживаємо іменник або дієслово з -ing: interested in learning.\nПриклад: I’m interested in learning French.",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-free_time-10-build",
+    "type": "build_sentence",
+    "topic": "free_time",
+    "level": "A2",
+    "prompt": "Склади речення: I’m interested in learning French.",
+    "prompt_uk": "",
+    "options": [
+      "I’m",
+      "interested",
+      "in",
+      "learning",
+      "French."
+    ],
+    "answer": "I’m interested in learning French.",
+    "explanation_uk": "Після interested in вживаємо іменник або дієслово з -ing: interested in learning.\nПриклад: I’m interested in learning French.",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-greetings-01-05-neg",
+    "type": "multiple_choice",
+    "topic": "greetings",
+    "level": "A2",
+    "prompt": "Choose the negative form: called",
+    "prompt_uk": "",
+    "options": [
+      "I didn't call my friend yesterday.",
+      "called",
+      "Did I call my friend yesterday?"
+    ],
+    "answer": "I didn't call my friend yesterday.",
+    "explanation_uk": "Заперечення в Past Simple: didn't + початкова форма. Після didn't кажемо call, не called.\nПриклад: I didn't call my friend yesterday.",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-greetings-01-06-trneg",
+    "type": "translate_choice",
+    "topic": "greetings",
+    "level": "A2",
+    "prompt": "Translate into English: «Я не телефонував другові вчора.»",
+    "prompt_uk": "",
+    "options": [
+      "I didn't call my friend yesterday.",
+      "called",
+      "Did I call my friend yesterday?"
+    ],
+    "answer": "I didn't call my friend yesterday.",
+    "explanation_uk": "Заперечення в Past Simple: didn't + початкова форма. Після didn't кажемо call, не called.\nПриклад: I didn't call my friend yesterday.",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-greetings-01-07-fbneg",
+    "type": "fill_blank",
+    "topic": "greetings",
+    "level": "A2",
+    "prompt": "I ___ call my friend yesterday.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "didn't",
+    "accepted": [
+      "didn't"
+    ],
+    "explanation_uk": "Заперечення в Past Simple: didn't + початкова форма. Після didn't кажемо call, не called.\nПриклад: I didn't call my friend yesterday.",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-greetings-01-08-buildneg",
+    "type": "build_sentence",
+    "topic": "greetings",
+    "level": "A2",
+    "prompt": "Build the negative sentence: Я не телефонував другові вчора.",
+    "prompt_uk": "",
+    "options": [
+      "I",
+      "didn't",
+      "call",
+      "my",
+      "friend",
+      "yesterday."
+    ],
+    "answer": "I didn't call my friend yesterday.",
+    "explanation_uk": "Заперечення в Past Simple: didn't + початкова форма. Після didn't кажемо call, не called.\nПриклад: I didn't call my friend yesterday.",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-greetings-01-09-qmc",
+    "type": "multiple_choice",
+    "topic": "greetings",
+    "level": "A2",
+    "prompt": "Choose the correct question for: called",
+    "prompt_uk": "",
+    "options": [
+      "Did I call my friend yesterday?",
+      "called",
+      "I didn't call my friend yesterday."
+    ],
+    "answer": "Did I call my friend yesterday?",
+    "explanation_uk": "Запитання в Past Simple: Did + підмет + початкова форма дієслова.\nПриклад: Did I call my friend yesterday?",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-greetings-01-10-qtr",
+    "type": "translate_choice",
+    "topic": "greetings",
+    "level": "A2",
+    "prompt": "Translate into English: «Я телефонував другові вчора?»",
+    "prompt_uk": "",
+    "options": [
+      "Did I call my friend yesterday?",
+      "I didn't call my friend yesterday.",
+      "called"
+    ],
+    "answer": "Did I call my friend yesterday?",
+    "explanation_uk": "Запитання в Past Simple: Did + підмет + початкова форма дієслова.\nПриклад: Did I call my friend yesterday?",
+    "tags": [
+      "greetings"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-family-02-05-neg",
+    "type": "multiple_choice",
+    "topic": "family",
+    "level": "A2",
+    "prompt": "Choose the negative form: taller",
+    "prompt_uk": "",
+    "options": [
+      "My brother isn't taller than me.",
+      "taller",
+      "Is my brother taller than me?"
+    ],
+    "answer": "My brother isn't taller than me.",
+    "explanation_uk": "Заперечення з be: is not / isn't перед прикметником.\nПриклад: My brother isn't taller than me.",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-family-02-06-trneg",
+    "type": "translate_choice",
+    "topic": "family",
+    "level": "A2",
+    "prompt": "Translate into English: «Мій брат не вищий за мене.»",
+    "prompt_uk": "",
+    "options": [
+      "My brother isn't taller than me.",
+      "taller",
+      "Is my brother taller than me?"
+    ],
+    "answer": "My brother isn't taller than me.",
+    "explanation_uk": "Заперечення з be: is not / isn't перед прикметником.\nПриклад: My brother isn't taller than me.",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-family-02-07-fbneg",
+    "type": "fill_blank",
+    "topic": "family",
+    "level": "A2",
+    "prompt": "My brother ___ taller than me.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "isn't",
+    "accepted": [
+      "isn't"
+    ],
+    "explanation_uk": "Заперечення з be: is not / isn't перед прикметником.\nПриклад: My brother isn't taller than me.",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-family-02-08-buildneg",
+    "type": "build_sentence",
+    "topic": "family",
+    "level": "A2",
+    "prompt": "Build the negative sentence: Мій брат не вищий за мене.",
+    "prompt_uk": "",
+    "options": [
+      "My",
+      "brother",
+      "isn't",
+      "taller",
+      "than",
+      "me."
+    ],
+    "answer": "My brother isn't taller than me.",
+    "explanation_uk": "Заперечення з be: is not / isn't перед прикметником.\nПриклад: My brother isn't taller than me.",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-family-02-09-qmc",
+    "type": "multiple_choice",
+    "topic": "family",
+    "level": "A2",
+    "prompt": "Choose the correct question for: taller",
+    "prompt_uk": "",
+    "options": [
+      "Is my brother taller than me?",
+      "taller",
+      "My brother isn't taller than me."
+    ],
+    "answer": "Is my brother taller than me?",
+    "explanation_uk": "У запитанні з be постав is перед підметом.\nПриклад: Is my brother taller than me?",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-family-02-10-qtr",
+    "type": "translate_choice",
+    "topic": "family",
+    "level": "A2",
+    "prompt": "Translate into English: «Мій брат вищий за мене?»",
+    "prompt_uk": "",
+    "options": [
+      "Is my brother taller than me?",
+      "My brother isn't taller than me.",
+      "taller"
+    ],
+    "answer": "Is my brother taller than me?",
+    "explanation_uk": "У запитанні з be постав is перед підметом.\nПриклад: Is my brother taller than me?",
+    "tags": [
+      "family"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-food-03-05-neg",
+    "type": "multiple_choice",
+    "topic": "food",
+    "level": "A2",
+    "prompt": "Choose the negative form: any",
+    "prompt_uk": "",
+    "options": [
+      "There isn't any milk left.",
+      "any",
+      "Is there any milk left?"
+    ],
+    "answer": "There isn't any milk left.",
+    "explanation_uk": "З незлічуваним milk кажемо any milk; у ствердженні часто вживаємо some milk.\nПриклад: There isn't any milk left.",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-food-03-06-trneg",
+    "type": "translate_choice",
+    "topic": "food",
+    "level": "A2",
+    "prompt": "Translate into English: «Молока більше не залишилося.»",
+    "prompt_uk": "",
+    "options": [
+      "There isn't any milk left.",
+      "any",
+      "Is there any milk left?"
+    ],
+    "answer": "There isn't any milk left.",
+    "explanation_uk": "З незлічуваним milk кажемо any milk; у ствердженні часто вживаємо some milk.\nПриклад: There isn't any milk left.",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-food-03-07-fbneg",
+    "type": "fill_blank",
+    "topic": "food",
+    "level": "A2",
+    "prompt": "There ___ any milk left.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "isn't",
+    "accepted": [
+      "isn't"
+    ],
+    "explanation_uk": "З незлічуваним milk кажемо any milk; у ствердженні часто вживаємо some milk.\nПриклад: There isn't any milk left.",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-food-03-08-buildneg",
+    "type": "build_sentence",
+    "topic": "food",
+    "level": "A2",
+    "prompt": "Build the negative sentence: Молока більше не залишилося.",
+    "prompt_uk": "",
+    "options": [
+      "There",
+      "isn't",
+      "any",
+      "milk",
+      "left."
+    ],
+    "answer": "There isn't any milk left.",
+    "explanation_uk": "З незлічуваним milk кажемо any milk; у ствердженні часто вживаємо some milk.\nПриклад: There isn't any milk left.",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-food-03-09-qmc",
+    "type": "multiple_choice",
+    "topic": "food",
+    "level": "A2",
+    "prompt": "Choose the correct question for: any",
+    "prompt_uk": "",
+    "options": [
+      "Is there any milk left?",
+      "any",
+      "There isn't any milk left."
+    ],
+    "answer": "Is there any milk left?",
+    "explanation_uk": "У запитанні any ставимо перед незлічуваним іменником: Is there any milk?\nПриклад: Is there any milk left?",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-food-03-10-qtr",
+    "type": "translate_choice",
+    "topic": "food",
+    "level": "A2",
+    "prompt": "Translate into English: «Залишилося молоко?»",
+    "prompt_uk": "",
+    "options": [
+      "Is there any milk left?",
+      "There isn't any milk left.",
+      "any"
+    ],
+    "answer": "Is there any milk left?",
+    "explanation_uk": "У запитанні any ставимо перед незлічуваним іменником: Is there any milk?\nПриклад: Is there any milk left?",
+    "tags": [
+      "food"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-home-04-05-neg",
+    "type": "multiple_choice",
+    "topic": "home",
+    "level": "A2",
+    "prompt": "Choose the negative form: since",
+    "prompt_uk": "",
+    "options": [
+      "We haven't lived here since 2020.",
+      "since",
+      "Have we lived here since 2020?"
+    ],
+    "answer": "We haven't lived here since 2020.",
+    "explanation_uk": "У запереченні додаємо not після have / has: haven't lived.\nПриклад: We haven't lived here since 2020.",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-home-04-06-trneg",
+    "type": "translate_choice",
+    "topic": "home",
+    "level": "A2",
+    "prompt": "Translate into English: «Ми не живемо тут із 2020 року.»",
+    "prompt_uk": "",
+    "options": [
+      "We haven't lived here since 2020.",
+      "since",
+      "Have we lived here since 2020?"
+    ],
+    "answer": "We haven't lived here since 2020.",
+    "explanation_uk": "У запереченні додаємо not після have / has: haven't lived.\nПриклад: We haven't lived here since 2020.",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-home-04-07-fbneg",
+    "type": "fill_blank",
+    "topic": "home",
+    "level": "A2",
+    "prompt": "We ___ lived here since 2020.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "haven't",
+    "accepted": [
+      "haven't"
+    ],
+    "explanation_uk": "У запереченні додаємо not після have / has: haven't lived.\nПриклад: We haven't lived here since 2020.",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-home-04-08-buildneg",
+    "type": "build_sentence",
+    "topic": "home",
+    "level": "A2",
+    "prompt": "Build the negative sentence: Ми не живемо тут із 2020 року.",
+    "prompt_uk": "",
+    "options": [
+      "We",
+      "haven't",
+      "lived",
+      "here",
+      "since",
+      "2020."
+    ],
+    "answer": "We haven't lived here since 2020.",
+    "explanation_uk": "У запереченні додаємо not після have / has: haven't lived.\nПриклад: We haven't lived here since 2020.",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-home-04-09-qmc",
+    "type": "multiple_choice",
+    "topic": "home",
+    "level": "A2",
+    "prompt": "Choose the correct question for: since",
+    "prompt_uk": "",
+    "options": [
+      "Have we lived here since 2020?",
+      "since",
+      "We haven't lived here since 2020."
+    ],
+    "answer": "Have we lived here since 2020?",
+    "explanation_uk": "У запитанні have / has ставимо перед підметом: Have we lived…?\nПриклад: Have we lived here since 2020?",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-home-04-10-qtr",
+    "type": "translate_choice",
+    "topic": "home",
+    "level": "A2",
+    "prompt": "Translate into English: «Ми живемо тут із 2020 року?»",
+    "prompt_uk": "",
+    "options": [
+      "Have we lived here since 2020?",
+      "We haven't lived here since 2020.",
+      "since"
+    ],
+    "answer": "Have we lived here since 2020?",
+    "explanation_uk": "У запитанні have / has ставимо перед підметом: Have we lived…?\nПриклад: Have we lived here since 2020?",
+    "tags": [
+      "home"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-routine-05-05-neg",
+    "type": "multiple_choice",
+    "topic": "routine",
+    "level": "A2",
+    "prompt": "Choose the negative form: was cooking",
+    "prompt_uk": "",
+    "options": [
+      "She wasn't cooking dinner when I arrived.",
+      "was cooking",
+      "Was she cooking dinner when I arrived?"
+    ],
+    "answer": "She wasn't cooking dinner when I arrived.",
+    "explanation_uk": "Заперечення: was / were + not + дієслово з -ing.\nПриклад: She wasn't cooking dinner when I arrived.",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-routine-05-06-trneg",
+    "type": "translate_choice",
+    "topic": "routine",
+    "level": "A2",
+    "prompt": "Translate into English: «Вона не готувала вечерю, коли я прийшов.»",
+    "prompt_uk": "",
+    "options": [
+      "She wasn't cooking dinner when I arrived.",
+      "was cooking",
+      "Was she cooking dinner when I arrived?"
+    ],
+    "answer": "She wasn't cooking dinner when I arrived.",
+    "explanation_uk": "Заперечення: was / were + not + дієслово з -ing.\nПриклад: She wasn't cooking dinner when I arrived.",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-routine-05-07-fbneg",
+    "type": "fill_blank",
+    "topic": "routine",
+    "level": "A2",
+    "prompt": "She ___ cooking dinner when I arrived.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "wasn't",
+    "accepted": [
+      "wasn't"
+    ],
+    "explanation_uk": "Заперечення: was / were + not + дієслово з -ing.\nПриклад: She wasn't cooking dinner when I arrived.",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-routine-05-08-buildneg",
+    "type": "build_sentence",
+    "topic": "routine",
+    "level": "A2",
+    "prompt": "Build the negative sentence: Вона не готувала вечерю, коли я прийшов.",
+    "prompt_uk": "",
+    "options": [
+      "She",
+      "wasn't",
+      "cooking",
+      "dinner",
+      "when",
+      "I",
+      "arrived."
+    ],
+    "answer": "She wasn't cooking dinner when I arrived.",
+    "explanation_uk": "Заперечення: was / were + not + дієслово з -ing.\nПриклад: She wasn't cooking dinner when I arrived.",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-routine-05-09-qmc",
+    "type": "multiple_choice",
+    "topic": "routine",
+    "level": "A2",
+    "prompt": "Choose the correct question for: was cooking",
+    "prompt_uk": "",
+    "options": [
+      "Was she cooking dinner when I arrived?",
+      "was cooking",
+      "She wasn't cooking dinner when I arrived."
+    ],
+    "answer": "Was she cooking dinner when I arrived?",
+    "explanation_uk": "У запитанні was / were ставимо перед підметом.\nПриклад: Was she cooking dinner when I arrived?",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-routine-05-10-qtr",
+    "type": "translate_choice",
+    "topic": "routine",
+    "level": "A2",
+    "prompt": "Translate into English: «Вона готувала вечерю, коли я прийшов?»",
+    "prompt_uk": "",
+    "options": [
+      "Was she cooking dinner when I arrived?",
+      "She wasn't cooking dinner when I arrived.",
+      "was cooking"
+    ],
+    "answer": "Was she cooking dinner when I arrived?",
+    "explanation_uk": "У запитанні was / were ставимо перед підметом.\nПриклад: Was she cooking dinner when I arrived?",
+    "tags": [
+      "routine"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-school-06-05-neg",
+    "type": "multiple_choice",
+    "topic": "school",
+    "level": "A2",
+    "prompt": "Choose the negative form: have to",
+    "prompt_uk": "",
+    "options": [
+      "You don't have to wear a uniform at this school.",
+      "have to",
+      "Do you have to wear a uniform at this school?"
+    ],
+    "answer": "You don't have to wear a uniform at this school.",
+    "explanation_uk": "Don't have to означає «не потрібно», а не «заборонено».\nПриклад: You don't have to wear a uniform at this school.",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-school-06-06-trneg",
+    "type": "translate_choice",
+    "topic": "school",
+    "level": "A2",
+    "prompt": "Translate into English: «Тобі не потрібно носити форму в цій школі.»",
+    "prompt_uk": "",
+    "options": [
+      "You don't have to wear a uniform at this school.",
+      "have to",
+      "Do you have to wear a uniform at this school?"
+    ],
+    "answer": "You don't have to wear a uniform at this school.",
+    "explanation_uk": "Don't have to означає «не потрібно», а не «заборонено».\nПриклад: You don't have to wear a uniform at this school.",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-school-06-07-fbneg",
+    "type": "fill_blank",
+    "topic": "school",
+    "level": "A2",
+    "prompt": "You ___ have to wear a uniform at this school.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "don't",
+    "accepted": [
+      "don't"
+    ],
+    "explanation_uk": "Don't have to означає «не потрібно», а не «заборонено».\nПриклад: You don't have to wear a uniform at this school.",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-school-06-08-buildneg",
+    "type": "build_sentence",
+    "topic": "school",
+    "level": "A2",
+    "prompt": "Build the negative sentence: Тобі не потрібно носити форму в цій школі.",
+    "prompt_uk": "",
+    "options": [
+      "You",
+      "don't",
+      "have",
+      "to",
+      "wear",
+      "a",
+      "uniform",
+      "at",
+      "this",
+      "school."
+    ],
+    "answer": "You don't have to wear a uniform at this school.",
+    "explanation_uk": "Don't have to означає «не потрібно», а не «заборонено».\nПриклад: You don't have to wear a uniform at this school.",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-school-06-09-qmc",
+    "type": "multiple_choice",
+    "topic": "school",
+    "level": "A2",
+    "prompt": "Choose the correct question for: have to",
+    "prompt_uk": "",
+    "options": [
+      "Do you have to wear a uniform at this school?",
+      "have to",
+      "You don't have to wear a uniform at this school."
+    ],
+    "answer": "Do you have to wear a uniform at this school?",
+    "explanation_uk": "У запитанні: Do + you + have to + дієслово?\nПриклад: Do you have to wear a uniform at this school?",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-school-06-10-qtr",
+    "type": "translate_choice",
+    "topic": "school",
+    "level": "A2",
+    "prompt": "Translate into English: «Тобі потрібно носити форму в цій школі?»",
+    "prompt_uk": "",
+    "options": [
+      "Do you have to wear a uniform at this school?",
+      "You don't have to wear a uniform at this school.",
+      "have to"
+    ],
+    "answer": "Do you have to wear a uniform at this school?",
+    "explanation_uk": "У запитанні: Do + you + have to + дієслово?\nПриклад: Do you have to wear a uniform at this school?",
+    "tags": [
+      "school"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-travel-07-05-neg",
+    "type": "multiple_choice",
+    "topic": "travel",
+    "level": "A2",
+    "prompt": "Choose the negative form: had left",
+    "prompt_uk": "",
+    "options": [
+      "The train hadn't left before we reached the station.",
+      "had left",
+      "Had the train left before we reached the station?"
+    ],
+    "answer": "The train hadn't left before we reached the station.",
+    "explanation_uk": "Заперечення: hadn't + третя форма дієслова.\nПриклад: The train hadn't left before we reached the station.",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-travel-07-06-trneg",
+    "type": "translate_choice",
+    "topic": "travel",
+    "level": "A2",
+    "prompt": "Translate into English: «Поїзд не поїхав до того, як ми дісталися станції.»",
+    "prompt_uk": "",
+    "options": [
+      "The train hadn't left before we reached the station.",
+      "had left",
+      "Had the train left before we reached the station?"
+    ],
+    "answer": "The train hadn't left before we reached the station.",
+    "explanation_uk": "Заперечення: hadn't + третя форма дієслова.\nПриклад: The train hadn't left before we reached the station.",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-travel-07-07-fbneg",
+    "type": "fill_blank",
+    "topic": "travel",
+    "level": "A2",
+    "prompt": "The train ___ left before we reached the station.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "hadn't",
+    "accepted": [
+      "hadn't"
+    ],
+    "explanation_uk": "Заперечення: hadn't + третя форма дієслова.\nПриклад: The train hadn't left before we reached the station.",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-travel-07-08-buildneg",
+    "type": "build_sentence",
+    "topic": "travel",
+    "level": "A2",
+    "prompt": "Build the negative sentence: Поїзд не поїхав до того, як ми дісталися станції.",
+    "prompt_uk": "",
+    "options": [
+      "The",
+      "train",
+      "hadn't",
+      "left",
+      "before",
+      "we",
+      "reached",
+      "the",
+      "station."
+    ],
+    "answer": "The train hadn't left before we reached the station.",
+    "explanation_uk": "Заперечення: hadn't + третя форма дієслова.\nПриклад: The train hadn't left before we reached the station.",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-travel-07-09-qmc",
+    "type": "multiple_choice",
+    "topic": "travel",
+    "level": "A2",
+    "prompt": "Choose the correct question for: had left",
+    "prompt_uk": "",
+    "options": [
+      "Had the train left before we reached the station?",
+      "had left",
+      "The train hadn't left before we reached the station."
+    ],
+    "answer": "Had the train left before we reached the station?",
+    "explanation_uk": "У запитанні had ставимо перед підметом: Had the train left…?\nПриклад: Had the train left before we reached the station?",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-travel-07-10-qtr",
+    "type": "translate_choice",
+    "topic": "travel",
+    "level": "A2",
+    "prompt": "Translate into English: «Поїзд поїхав до нашого прибуття?»",
+    "prompt_uk": "",
+    "options": [
+      "Had the train left before we reached the station?",
+      "The train hadn't left before we reached the station.",
+      "had left"
+    ],
+    "answer": "Had the train left before we reached the station?",
+    "explanation_uk": "У запитанні had ставимо перед підметом: Had the train left…?\nПриклад: Had the train left before we reached the station?",
+    "tags": [
+      "travel"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-weather-08-05-neg",
+    "type": "multiple_choice",
+    "topic": "weather",
+    "level": "A2",
+    "prompt": "Choose the negative form: will stay",
+    "prompt_uk": "",
+    "options": [
+      "If it doesn't rain, we won't stay at home.",
+      "will stay",
+      "Will we stay at home if it rains?"
+    ],
+    "answer": "If it doesn't rain, we won't stay at home.",
+    "explanation_uk": "У if-частині заперечення утворюємо з don't / doesn't; у головній — won't.\nПриклад: If it doesn't rain, we won't stay at home.",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-weather-08-06-trneg",
+    "type": "translate_choice",
+    "topic": "weather",
+    "level": "A2",
+    "prompt": "Translate into English: «Якщо не буде дощу, ми не залишимося вдома.»",
+    "prompt_uk": "",
+    "options": [
+      "If it doesn't rain, we won't stay at home.",
+      "will stay",
+      "Will we stay at home if it rains?"
+    ],
+    "answer": "If it doesn't rain, we won't stay at home.",
+    "explanation_uk": "У if-частині заперечення утворюємо з don't / doesn't; у головній — won't.\nПриклад: If it doesn't rain, we won't stay at home.",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-weather-08-07-fbneg",
+    "type": "fill_blank",
+    "topic": "weather",
+    "level": "A2",
+    "prompt": "If it ___ rain, we won't stay at home.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "doesn't",
+    "accepted": [
+      "doesn't"
+    ],
+    "explanation_uk": "У if-частині заперечення утворюємо з don't / doesn't; у головній — won't.\nПриклад: If it doesn't rain, we won't stay at home.",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-weather-08-08-buildneg",
+    "type": "build_sentence",
+    "topic": "weather",
+    "level": "A2",
+    "prompt": "Build the negative sentence: Якщо не буде дощу, ми не залишимося вдома.",
+    "prompt_uk": "",
+    "options": [
+      "If",
+      "it",
+      "doesn't",
+      "rain,",
+      "we",
+      "won't",
+      "stay",
+      "at",
+      "home."
+    ],
+    "answer": "If it doesn't rain, we won't stay at home.",
+    "explanation_uk": "У if-частині заперечення утворюємо з don't / doesn't; у головній — won't.\nПриклад: If it doesn't rain, we won't stay at home.",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-weather-08-09-qmc",
+    "type": "multiple_choice",
+    "topic": "weather",
+    "level": "A2",
+    "prompt": "Choose the correct question for: will stay",
+    "prompt_uk": "",
+    "options": [
+      "Will we stay at home if it rains?",
+      "will stay",
+      "If it doesn't rain, we won't stay at home."
+    ],
+    "answer": "Will we stay at home if it rains?",
+    "explanation_uk": "У питанні will ставимо перед підметом. Після if не ставимо will.\nПриклад: Will we stay at home if it rains?",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-weather-08-10-qtr",
+    "type": "translate_choice",
+    "topic": "weather",
+    "level": "A2",
+    "prompt": "Translate into English: «Ми залишимося вдома, якщо буде дощ?»",
+    "prompt_uk": "",
+    "options": [
+      "Will we stay at home if it rains?",
+      "If it doesn't rain, we won't stay at home.",
+      "will stay"
+    ],
+    "answer": "Will we stay at home if it rains?",
+    "explanation_uk": "У питанні will ставимо перед підметом. Після if не ставимо will.\nПриклад: Will we stay at home if it rains?",
+    "tags": [
+      "weather"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-shopping-09-05-neg",
+    "type": "multiple_choice",
+    "topic": "shopping",
+    "level": "A2",
+    "prompt": "Choose the negative form: lowest",
+    "prompt_uk": "",
+    "options": [
+      "This isn't the lowest price in the shop.",
+      "lowest",
+      "Is this the lowest price in the shop?"
+    ],
+    "answer": "This isn't the lowest price in the shop.",
+    "explanation_uk": "Заперечення з be: is not / isn't перед іменною частиною.\nПриклад: This isn't the lowest price in the shop.",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-shopping-09-06-trneg",
+    "type": "translate_choice",
+    "topic": "shopping",
+    "level": "A2",
+    "prompt": "Translate into English: «Це не найнижча ціна в крамниці.»",
+    "prompt_uk": "",
+    "options": [
+      "This isn't the lowest price in the shop.",
+      "lowest",
+      "Is this the lowest price in the shop?"
+    ],
+    "answer": "This isn't the lowest price in the shop.",
+    "explanation_uk": "Заперечення з be: is not / isn't перед іменною частиною.\nПриклад: This isn't the lowest price in the shop.",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-shopping-09-07-fbneg",
+    "type": "fill_blank",
+    "topic": "shopping",
+    "level": "A2",
+    "prompt": "This ___ the lowest price in the shop.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "isn't",
+    "accepted": [
+      "isn't"
+    ],
+    "explanation_uk": "Заперечення з be: is not / isn't перед іменною частиною.\nПриклад: This isn't the lowest price in the shop.",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-shopping-09-08-buildneg",
+    "type": "build_sentence",
+    "topic": "shopping",
+    "level": "A2",
+    "prompt": "Build the negative sentence: Це не найнижча ціна в крамниці.",
+    "prompt_uk": "",
+    "options": [
+      "This",
+      "isn't",
+      "the",
+      "lowest",
+      "price",
+      "in",
+      "the",
+      "shop."
+    ],
+    "answer": "This isn't the lowest price in the shop.",
+    "explanation_uk": "Заперечення з be: is not / isn't перед іменною частиною.\nПриклад: This isn't the lowest price in the shop.",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-shopping-09-09-qmc",
+    "type": "multiple_choice",
+    "topic": "shopping",
+    "level": "A2",
+    "prompt": "Choose the correct question for: lowest",
+    "prompt_uk": "",
+    "options": [
+      "Is this the lowest price in the shop?",
+      "lowest",
+      "This isn't the lowest price in the shop."
+    ],
+    "answer": "Is this the lowest price in the shop?",
+    "explanation_uk": "У запитанні з be постав is перед підметом.\nПриклад: Is this the lowest price in the shop?",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-shopping-09-10-qtr",
+    "type": "translate_choice",
+    "topic": "shopping",
+    "level": "A2",
+    "prompt": "Translate into English: «Це найнижча ціна в крамниці?»",
+    "prompt_uk": "",
+    "options": [
+      "Is this the lowest price in the shop?",
+      "This isn't the lowest price in the shop.",
+      "lowest"
+    ],
+    "answer": "Is this the lowest price in the shop?",
+    "explanation_uk": "У запитанні з be постав is перед підметом.\nПриклад: Is this the lowest price in the shop?",
+    "tags": [
+      "shopping"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-free_time-10-05-neg",
+    "type": "multiple_choice",
+    "topic": "free_time",
+    "level": "A2",
+    "prompt": "Choose the negative form: in",
+    "prompt_uk": "",
+    "options": [
+      "I'm not interested in learning French.",
+      "in",
+      "Are you interested in learning French?"
+    ],
+    "answer": "I'm not interested in learning French.",
+    "explanation_uk": "Заперечення: am not / isn't interested in + іменник або -ing.\nПриклад: I'm not interested in learning French.",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-free_time-10-06-trneg",
+    "type": "translate_choice",
+    "topic": "free_time",
+    "level": "A2",
+    "prompt": "Translate into English: «Мені не цікаво вивчати французьку.»",
+    "prompt_uk": "",
+    "options": [
+      "I'm not interested in learning French.",
+      "in",
+      "Are you interested in learning French?"
+    ],
+    "answer": "I'm not interested in learning French.",
+    "explanation_uk": "Заперечення: am not / isn't interested in + іменник або -ing.\nПриклад: I'm not interested in learning French.",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-free_time-10-07-fbneg",
+    "type": "fill_blank",
+    "topic": "free_time",
+    "level": "A2",
+    "prompt": "I'm ___ interested in learning French.",
+    "prompt_uk": "Впиши пропущені слова англійською.",
+    "answer": "not",
+    "accepted": [
+      "not"
+    ],
+    "explanation_uk": "Заперечення: am not / isn't interested in + іменник або -ing.\nПриклад: I'm not interested in learning French.",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-free_time-10-08-buildneg",
+    "type": "build_sentence",
+    "topic": "free_time",
+    "level": "A2",
+    "prompt": "Build the negative sentence: Мені не цікаво вивчати французьку.",
+    "prompt_uk": "",
+    "options": [
+      "I'm",
+      "not",
+      "interested",
+      "in",
+      "learning",
+      "French."
+    ],
+    "answer": "I'm not interested in learning French.",
+    "explanation_uk": "Заперечення: am not / isn't interested in + іменник або -ing.\nПриклад: I'm not interested in learning French.",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-free_time-10-09-qmc",
+    "type": "multiple_choice",
+    "topic": "free_time",
+    "level": "A2",
+    "prompt": "Choose the correct question for: in",
+    "prompt_uk": "",
+    "options": [
+      "Are you interested in learning French?",
+      "in",
+      "I'm not interested in learning French."
+    ],
+    "answer": "Are you interested in learning French?",
+    "explanation_uk": "У запитанні am / is / are ставимо перед підметом.\nПриклад: Are you interested in learning French?",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  },
+  {
+    "id": "A2-free_time-10-10-qtr",
+    "type": "translate_choice",
+    "topic": "free_time",
+    "level": "A2",
+    "prompt": "Translate into English: «Тобі цікаво вивчати французьку?»",
+    "prompt_uk": "",
+    "options": [
+      "Are you interested in learning French?",
+      "I'm not interested in learning French.",
+      "in"
+    ],
+    "answer": "Are you interested in learning French?",
+    "explanation_uk": "У запитанні am / is / are ставимо перед підметом.\nПриклад: Are you interested in learning French?",
+    "tags": [
+      "free_time"
+    ],
+    "active": false
+  }
+]
