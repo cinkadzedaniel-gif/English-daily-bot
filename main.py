@@ -6,6 +6,9 @@ from aiogram.types import CallbackQuery
 from dotenv import load_dotenv
 import os 
 import asyncio
+
+load_dotenv()
+
 from handlers.start import start_router
 from handlers.registation import reg_router
 from Test_level.test import level_router
@@ -13,9 +16,7 @@ import database
 from scripts.validate_content import load_content
 from routers.menu import router as menu_router
 from routers.learning import router as learning_router
-
-
-load_dotenv()
+from routers.premium import router as premium_router
 
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 if not BOT_TOKEN:
@@ -45,6 +46,7 @@ dp.include_router(start_router)
 dp.include_router(reg_router)
 dp.include_router(level_router)
 dp.include_router(learning_router)
+dp.include_router(premium_router)
 dp.include_router(menu_router)
 
 

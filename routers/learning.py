@@ -11,6 +11,7 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 import database
 from services.learning import CONTENT, choose, due_exercises, exercise_by_id, is_correct
+from services.lessons import lesson_for
 
 router=Router()
 answer_locks=defaultdict(asyncio.Lock)
@@ -42,6 +43,16 @@ async def launch(c:CallbackQuery,state:FSMContext,kind:str):
         if not items: await c.message.edit_text("🌿 Поки немає карток для повторення. Повернися трохи пізніше.",reply_markup=home_kb()); return
     else:
         topic=None if c.data.endswith("mixed") else (c.data.split(":",1)[1] if c.data.startswith(("topic:","quiz:")) else None)
+        if kind == "learning" and topic:
+            lesson = lesson_for(level, topic)
+            if lesson:
+                kb = InlineKeyboardMarkup(inline_keyboard=[
+                    [InlineKeyboardButton(text="Почати вправи ➡️", callback_data=f"lessonstart:{topic}")],
+                    [InlineKeyboardButton(text="↩️ До тем", callback_data="learning")],
+                ])
+                await c.message.edit_text(lesson, reply_markup=kb)
+                await state.update_data(pending_topic=topic, pending_level=level)
+                return
         items=choose(level,10,topic)
     if not items:
         await c.message.edit_text(f"Для рівня {level} поки немає завдань за цією темою.",reply_markup=home_kb()); return
@@ -181,6 +192,21 @@ async def next_question(c:CallbackQuery,state:FSMContext):
 async def topic_selected(c:CallbackQuery,state:FSMContext):
     await c.answer()
     await launch(c,state,"test" if c.data.startswith("quiz:") else "learning")
+
+@router.callback_query(F.data.startswith("lessonstart:"))
+async def start_lesson_exercises(c:CallbackQuery,state:FSMContext):
+    await c.answer()
+    topic=c.data.split(":",1)[1]
+    data=await state.get_data()
+    if data.get("pending_topic") != topic:
+        await c.message.answer("Відкрий тему зі списку ще раз.",reply_markup=home_kb()); return
+    level=data["pending_level"]
+    items=choose(level,10,topic)
+    if not items:
+        await c.message.edit_text("Для цієї теми поки немає вправ.",reply_markup=home_kb()); return
+    sid=database.create_session(c.from_user.id,"learning")
+    await state.clear(); await state.update_data(items=[x["id"] for x in items],index=0,correct=0,session_id=sid,kind="learning",errors=[],user_id=c.from_user.id,last_action_ts=datetime.now(timezone.utc).timestamp(),visual_shown=False)
+    await show(c.message,state)
 
 async def finish(c,state):
     d=await state.get_data(); database.finish_session(d["session_id"],d["correct"])

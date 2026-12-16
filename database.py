@@ -49,6 +49,24 @@ def init_db() -> None:
         CREATE TABLE IF NOT EXISTS reminder_log (
           user_id INTEGER NOT NULL, date TEXT NOT NULL, PRIMARY KEY(user_id,date)
         );
+        CREATE TABLE IF NOT EXISTS premium_star_payments (
+          payload TEXT PRIMARY KEY, user_id INTEGER NOT NULL, amount_stars INTEGER NOT NULL,
+          status TEXT NOT NULL DEFAULT 'pending', charge_id TEXT UNIQUE,
+          created_at TEXT NOT NULL, paid_at TEXT, expires_at TEXT
+        );
+        CREATE INDEX IF NOT EXISTS idx_premium_star_payments_user_expiry
+          ON premium_star_payments(user_id, expires_at);
+        CREATE TABLE IF NOT EXISTS premium_terms_acceptances (
+          user_id INTEGER NOT NULL, version TEXT NOT NULL, accepted_at TEXT NOT NULL,
+          PRIMARY KEY(user_id, version)
+        );
+        CREATE TABLE IF NOT EXISTS free_premium_redemptions (
+          code_hash TEXT NOT NULL, user_id INTEGER NOT NULL,
+          granted_at TEXT NOT NULL, expires_at TEXT NOT NULL,
+          PRIMARY KEY(code_hash, user_id)
+        );
+        CREATE INDEX IF NOT EXISTS idx_free_premium_expiry ON free_premium_redemptions(user_id, expires_at);
+        UPDATE schema_version SET version=2;
         CREATE INDEX IF NOT EXISTS idx_sessions_user ON sessions(user_id);
         CREATE INDEX IF NOT EXISTS idx_attempts_user_time ON attempts(user_id, answered_at);
         CREATE INDEX IF NOT EXISTS idx_review_due ON review_items(user_id, next_review_at);
@@ -75,9 +93,91 @@ def profile(user_id: int):
 def delete_user(user_id: int) -> None:
     with connect() as db:
         existing={row["name"] for row in db.execute("SELECT name FROM sqlite_master WHERE type='table'")}
-        for table in ("attempts", "sessions", "review_items", "daily_goals", "daily_activity", "reminder_log", "users", "test_results"):
+        for table in ("attempts", "sessions", "review_items", "daily_goals", "daily_activity", "reminder_log", "premium_requests", "premium_subscriptions", "premium_star_payments", "premium_terms_acceptances", "free_premium_redemptions", "users", "test_results"):
             if table in existing:
                 db.execute(f"DELETE FROM {table} WHERE user_id=?", (user_id,))
+
+
+def premium_expiry(user_id: int) -> str | None:
+    from datetime import datetime, timezone
+    with connect() as db:
+        row = db.execute("SELECT MAX(expires_at) expires_at FROM ("
+                         "SELECT expires_at FROM premium_star_payments WHERE user_id=? AND status='paid' "
+                         "UNION ALL SELECT expires_at FROM free_premium_redemptions WHERE user_id=?)", (user_id, user_id)).fetchone()
+    expiry = row["expires_at"] if row else None
+    if expiry and datetime.fromisoformat(expiry) > datetime.now(timezone.utc):
+        return expiry
+    return None
+
+
+def redeem_free_premium(code: str, user_id: int, max_uses: int = 10, duration_days: int = 30) -> tuple[str, str | None]:
+    """Redeem a shareable code once per user, with a global per-code limit."""
+    import hashlib
+    from datetime import datetime, timedelta, timezone
+    code_hash = hashlib.sha256(code.strip().casefold().encode("utf-8")).hexdigest()
+    now = datetime.now(timezone.utc)
+    with connect() as db:
+        db.execute("BEGIN IMMEDIATE")
+        existing = db.execute("SELECT expires_at FROM free_premium_redemptions WHERE code_hash=? AND user_id=?",
+                              (code_hash, user_id)).fetchone()
+        if existing:
+            return "already_used", existing["expires_at"]
+        count = db.execute("SELECT COUNT(*) FROM free_premium_redemptions WHERE code_hash=?", (code_hash,)).fetchone()[0]
+        if count >= max_uses:
+            return "exhausted", None
+        previous = db.execute("SELECT MAX(expires_at) FROM ("
+                              "SELECT expires_at FROM premium_star_payments WHERE user_id=? AND status='paid' "
+                              "UNION ALL SELECT expires_at FROM free_premium_redemptions WHERE user_id=?)",
+                              (user_id, user_id)).fetchone()[0]
+        start = max(now, datetime.fromisoformat(previous)) if previous else now
+        expiry = (start + timedelta(days=duration_days)).isoformat()
+        db.execute("INSERT INTO free_premium_redemptions(code_hash,user_id,granted_at,expires_at) VALUES(?,?,?,?)",
+                   (code_hash, user_id, now.isoformat(), expiry))
+        return "granted", expiry
+
+
+def prepare_star_invoice(payload: str, user_id: int, amount_stars: int) -> None:
+    from datetime import datetime, timezone
+    with connect() as db:
+        db.execute("INSERT INTO premium_star_payments(payload,user_id,amount_stars,status,created_at) VALUES(?,?,?,'pending',?)",
+                   (payload, user_id, amount_stars, datetime.now(timezone.utc).isoformat()))
+
+
+def accept_premium_terms(user_id: int, version: str) -> None:
+    from datetime import datetime, timezone
+    with connect() as db:
+        db.execute("INSERT OR IGNORE INTO premium_terms_acceptances(user_id,version,accepted_at) VALUES(?,?,?)",
+                   (user_id, version, datetime.now(timezone.utc).isoformat()))
+
+
+def has_accepted_premium_terms(user_id: int, version: str) -> bool:
+    with connect() as db:
+        return db.execute("SELECT 1 FROM premium_terms_acceptances WHERE user_id=? AND version=?", (user_id, version)).fetchone() is not None
+
+
+def star_invoice_is_valid(payload: str, user_id: int, amount_stars: int) -> bool:
+    with connect() as db:
+        row = db.execute("SELECT 1 FROM premium_star_payments WHERE payload=? AND user_id=? AND amount_stars=? AND status='pending'",
+                         (payload, user_id, amount_stars)).fetchone()
+    return row is not None
+
+
+def record_star_payment(payload: str, user_id: int, amount_stars: int, charge_id: str, duration_days: int = 30) -> bool:
+    """Idempotently record a verified Stars payment and grant its entitlement."""
+    from datetime import datetime, timedelta, timezone
+    now = datetime.now(timezone.utc)
+    with connect() as db:
+        row = db.execute("SELECT * FROM premium_star_payments WHERE payload=? AND user_id=? AND amount_stars=? AND status='pending'",
+                         (payload, user_id, amount_stars)).fetchone()
+        if not row:
+            return False
+        previous = db.execute("SELECT MAX(expires_at) FROM premium_star_payments WHERE user_id=? AND status='paid'", (user_id,)).fetchone()[0]
+        active = max((datetime.fromisoformat(x) for x in (previous,) if x), default=now)
+        start = max(now, active)
+        expiry = (start + timedelta(days=duration_days)).isoformat()
+        cur = db.execute("UPDATE premium_star_payments SET status='paid',charge_id=?,paid_at=?,expires_at=? "
+                         "WHERE payload=? AND status='pending'", (charge_id, now.isoformat(), expiry, payload))
+        return cur.rowcount == 1
 
 
 def create_session(user_id: int, kind: str) -> int:

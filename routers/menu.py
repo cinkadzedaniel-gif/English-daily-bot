@@ -37,6 +37,9 @@ async def menu_action(c:CallbackQuery,state:FSMContext):
     if key in ("learn","test","review"):
         from routers.learning import launch
         await launch(c,state, "learning" if key=="learn" else key); return
+    if key == "premium":
+        from routers.premium import open_premium
+        await open_premium(c); return
     if not user:
         await c.message.answer("Спершу заверши реєстрацію через /start.",reply_markup=nav_kb()); return
     if key=="progress":

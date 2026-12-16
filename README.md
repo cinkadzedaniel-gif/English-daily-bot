@@ -8,7 +8,8 @@ Telegram-бот BOT LAB UA для щоденного вивчення англі
 2. `python -m venv .venv && source .venv/bin/activate`
 3. `pip install -r requirements.txt`
 4. Створи `.env` з рядком `BOT_TOKEN=...`.
-5. Запусти `python main.py`.
+5. Щоб увімкнути покупку Premium, додай `PREMIUM_PRICE_STARS=100` у `.env` і заміни 100 на обрану кількість Stars. Без ціни покупка вимкнена.
+6. Запусти `python main.py`.
 
 При запуску бот перевіряє вправи й додає відсутні таблиці до `test_results.db`. Існуюча таблиця `test_results` зберігається.
 
@@ -25,3 +26,9 @@ Telegram-бот BOT LAB UA для щоденного вивчення англі
 ## Розробка
 
 `python -m unittest discover -s tests` запускає тести логіки вправ, інтервалів Leitner, календарних меж, streak і валідатора. Дані Telegram-користувачів прив'язуються до числового `user_id`; `/delete_me` видаляє профіль та навчальні дані.
+
+## Easy English Premium
+
+Premium приймає Telegram Stars за разовий доступ на 30 днів без автопоновлення. Бот активує доступ після підтвердженого платежу; умови доступні через `/terms`, підтримка оплат — `/paysupport`. Налаштування та потік платежу описані в [docs/PREMIUM.md](docs/PREMIUM.md).
+
+Секретний подарунковий код із `.env` дає 30 днів безкоштовного Premium одному разу на акаунт, до 10 акаунтів.
